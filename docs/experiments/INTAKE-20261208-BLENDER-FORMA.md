@@ -1,0 +1,7 @@
+# Blender Furniture Agent / Forma — isolated 3D module benchmark intake
+Status: UNNUMBERED / DRAFT; MPE disposition: EXPERIMENT; owner Kupe Project; priority P1 below P0 release.
+Source: user-approved 2026-11-30 Blender Furniture Agent idea, Forma added 2026-12-05. Historical chat label "EXP-52" is NON-CANONICAL; earlier VidLab PR #143 has an unallocated FIFO claim.
+Objective: compare Blender Python/bpy + blender-skills with Forma on same ready-made 300/600/800mm cabinet modules, 16mm LDSP, fixed dimensions, OBJ/GLB output. Single parent experiment; Forma is a benchmark arm, not a separate global EXP.
+Hypothesis: demonstrate reusable, dimensionally accurate geometry at $0 without stretching modules or adding another production renderer. Measure dimensional deviation, output validity, human intervention, processing time, memory, licensing and reproducibility; no invented observations.
+CP-01: license, upstream trust and dependency audit. CP-02: freeze geometry fixtures, tolerances and baseline. CP-03: isolated $0 test when runtime available. CP-04: compare and report. No new repository, installation into production, external assets, paid resources, deployment or changes to manufacturing authority.
+Deep-change: STOP before any replacement of Kupe Project geometry/BOM/visualization contracts.
