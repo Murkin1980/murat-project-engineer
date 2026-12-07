@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-08",
   "experiments": [
     {
       "experiment_id": "EXP-ALEXANDRIA",
@@ -1042,6 +1042,101 @@
         "https://github.com/Murkin1980/murat-project-engineer/pull/134"
       ],
       "updated_at": "2026-11-20"
+    },
+    {
+      "experiment_id": "EXP-51",
+      "name": "OpenReply Instagram lead routing benchmark",
+      "owning_project": "Salamat Mebel",
+      "status": "PLANNED",
+      "why": "Evaluate reuse of comment-to-DM lead routing versus manual qualification without duplicate CRM, estimate tooling, or hosting.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/SM-OPENREPLY-20261122-INTAKE.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-51-55-fifo-20261208/docs/experiments/SM-OPENREPLY-20261122-INTAKE.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/142"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-52",
+      "name": "VidLab AI provider evaluation against existing video pipeline",
+      "owning_project": "AI Serial Studio",
+      "status": "PLANNED",
+      "why": "Evaluate VidLab provider fit, provenance, pricing and 3 synthetic cases against EXP-24/30/36/40/47 without building a parallel media pipeline.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/VIDLAB-20261123-INTAKE.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-51-55-fifo-20261208/docs/experiments/VIDLAB-20261123-INTAKE.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/143"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-53",
+      "name": "Fabivo MCP sheet cutting benchmark",
+      "owning_project": "Kupe Project",
+      "status": "PLANNED",
+      "why": "Measure sheet utilization, dimensional validity and reproducibility on a 10-part 16mm LDSP synthetic fixture against existing cutting method.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-51-55-fifo-20261208/docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-54",
+      "name": "Blender Furniture Agent and Forma module geometry benchmark",
+      "owning_project": "Kupe Project",
+      "status": "PLANNED",
+      "why": "Compare Blender/bpy and Forma on fixed 300/600/800mm 16mm LDSP modules for accuracy, OBJ/GLB validity and $0 feasibility; one parent experiment.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/INTAKE-20261208-BLENDER-FORMA.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-51-55-fifo-20261208/docs/experiments/INTAKE-20261208-BLENDER-FORMA.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-55",
+      "name": "Juice versus OpenPencil AI design benchmark",
+      "owning_project": "Kupe Project",
+      "status": "PLANNED",
+      "why": "Compare Juice+Codex, OpenPencil+Codex and Codex-only on the same synthetic checkout UI, desktop/mobile QA, editability and resource cost without changing Juice-first policy.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/INTAKE-20261208-AI-DESIGN-BENCHMARK.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-51-55-fifo-20261208/docs/experiments/INTAKE-20261208-AI-DESIGN-BENCHMARK.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "updated_at": "2026-12-08"
     }
   ]
 }
