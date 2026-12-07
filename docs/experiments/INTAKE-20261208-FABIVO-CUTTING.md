@@ -1,0 +1,7 @@
+# Fabivo MCP — furniture sheet-cut optimization intake
+Status: UNNUMBERED / DRAFT; MPE disposition: EXPERIMENT; owner Kupe Project; priority P1 below P0 release.
+Source: user-approved project discussion 2026-11-30. Historical chat label "EXP-51" is NON-CANONICAL, and must not claim the number held by earlier OpenReply PR #142.
+Objective: compare Fabivo MCP against existing cutting-map approach for a synthetic 10-part 16mm LDSP wardrobe. Sheet 2750×1830mm, 4mm kerf, 10mm trim. No new service or repo.
+Hypothesis: a documented run yields geometry-valid cut map with comparable or lower sheet usage/waste and no invalid parts. Record sheets consumed, utilization, waste, runtime, repeatability, and tool/license/security prerequisites. Any metric unavailable => BLOCKED, no invented result.
+CP-01: upstream/license/MCP risk and overlap audit, read-only. CP-02: $0 offline fixture and baseline. CP-03: isolated matched benchmark only after separately confirmed safe free access. CP-04: evidence and adoption/HOLD recommendation. No production BOM/cutting logic changes, no purchased plan, no credentials, no deploy, no CI spending.
+Source of truth: MPE experiments/EXPERIMENT_REGISTRY.json, only after FIFO registration. Deep-change: STOP if calculation authority/architecture changes.
