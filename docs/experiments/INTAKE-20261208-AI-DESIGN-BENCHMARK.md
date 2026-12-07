@@ -1,0 +1,8 @@
+# Juice vs OpenPencil — AI design tools benchmark intake
+Status: UNNUMBERED / DRAFT; MPE disposition: EXPERIMENT; owner Kupe Project / Murat Project Engineer; priority P1 below Kupe P0 acceptance.
+Source: user decision 2026-12-08. Earlier provisional name/number "EXP-53" is NON-CANONICAL until FIFO.
+Objective: compare Juice+Codex vs OpenPencil+Codex vs Codex baseline using the identical synthetic Kupe Project checkout / quote-request screen. Reuse existing visual infrastructure; do not create a parallel design system. Existing Juice-first visual-design rule stays unchanged.
+Hypothesis: at least one assisted path measurably improves accepted frontend quality or revision effort compared with Codex alone, at $0 extra spend.
+CP-00 read-only license/MCP/access/quotas security checks; CP-01 frozen task/fixtures; CP-02 Juice path; CP-03 OpenPencil path; CP-04 Codex control; CP-05 desktop/mobile Playwright and screenshots; CP-06 identical follow-up design edits; CP-07 scored recommendation. First pilot one run per path; up to three each only if free allowance proven and separately authorized.
+Metrics weights: visual 20%, usability 20%, mobile 15%, code 15%, spec 10%, resource cost 10%, editability 10%; report time, tokens and failure cases. Browser failures => BLOCKED, not PASS.
+Synthetic fixtures only; no WhatsApp/Telegram live messages, no payment, no production, no deployment, no credential installation, no unauthorized external model spend. Deep-change: STOP before replacing existing Juice design instruction or shared UI architecture.
