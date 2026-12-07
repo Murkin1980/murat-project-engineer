@@ -1080,6 +1080,25 @@
         "https://github.com/Murkin1980/murat-project-engineer/pull/143"
       ],
       "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-53",
+      "name": "Fabivo MCP sheet cutting benchmark",
+      "owning_project": "Kupe Project",
+      "status": "PLANNED",
+      "why": "Measure sheet utilization, dimensional validity and reproducibility on a 10-part 16mm LDSP synthetic fixture against existing cutting method.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "updated_at": "2026-12-08"
     }
   ]
 }
