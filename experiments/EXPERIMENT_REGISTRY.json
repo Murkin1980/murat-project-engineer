@@ -1099,6 +1099,25 @@
         "https://github.com/Murkin1980/murat-project-engineer/pull/144"
       ],
       "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-54",
+      "name": "Blender Furniture Agent and Forma module geometry benchmark",
+      "owning_project": "Kupe Project",
+      "status": "PLANNED",
+      "why": "Compare Blender/bpy and Forma on fixed 300/600/800mm 16mm LDSP modules for accuracy, OBJ/GLB validity and $0 feasibility; one parent experiment.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/INTAKE-20261208-BLENDER-FORMA.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/experiments/INTAKE-20261208-BLENDER-FORMA.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "updated_at": "2026-12-08"
     }
   ]
 }
