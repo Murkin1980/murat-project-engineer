@@ -1061,6 +1061,25 @@
         "https://github.com/Murkin1980/murat-project-engineer/pull/142"
       ],
       "updated_at": "2026-12-08"
+    },
+    {
+      "experiment_id": "EXP-52",
+      "name": "VidLab AI provider evaluation against existing video pipeline",
+      "owning_project": "AI Serial Studio",
+      "status": "PLANNED",
+      "why": "Evaluate VidLab provider fit, provenance, pricing and 3 synthetic cases against EXP-24/30/36/40/47 without building a parallel media pipeline.",
+      "date_added": "2026-12-08",
+      "next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "docs/experiments/VIDLAB-20261123-INTAKE.md",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-52-vidlab-20261208/docs/experiments/VIDLAB-20261123-INTAKE.md"
+      ],
+      "pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/143"
+      ],
+      "updated_at": "2026-12-08"
     }
   ]
 }
