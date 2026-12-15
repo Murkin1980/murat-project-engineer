@@ -1,0 +1,1645 @@
+{
+  "schema_version": "1.0.0",
+  "artifact": "STYLE_DNA_ENGINE_CONSOLIDATION_MAP",
+  "audit": {
+    "date": "2026-12-15",
+    "mode": "READ_ONLY",
+    "branch": "arena/f7827bc6-murat-project-engineer",
+    "head_sha": "0eec6d1fc4df112718c706da170ae7a837bf990b",
+    "branch_base_sha": "3c456b2a97d45237542ec766c12e22e50a2c45ac",
+    "origin_main_sha_at_audit": "3c456b2a97d45237542ec766c12e22e50a2c45ac",
+    "registry_path": "experiments/EXPERIMENT_REGISTRY.json",
+    "registry_updated_at": "2026-12-08",
+    "registry_sha256": "d76df2f5e88447af2dab4f4de0e97a53cb06919a55131811cd5ecd268f335eec",
+    "registry_entry_count": 55,
+    "openish_status_counts": {
+      "PLANNED": 27,
+      "HOLD": 6,
+      "READY_TO_TEST": 1,
+      "PARTIAL": 2
+    },
+    "openish_entry_count": 36,
+    "project_tests": "NOT_RUN",
+    "external_install_or_execution": "NOT_RUN",
+    "bootstrap_precondition": {
+      "experiment": "EXP-29",
+      "checkpoint": "CP-09",
+      "status": "FRESH",
+      "source_ref_count": 8,
+      "verifier_checks": 9,
+      "all_checks_true": true,
+      "json_output": "temporary /tmp/mpe-cp01-style-audit-EXP29-CP09.json; not committed",
+      "json_sha256": "2f9fb0eb66a02494e9cb08bd45d2f8cc1a76157f400cf494aba75ec67d0b4dca",
+      "markdown_output": "temporary /tmp/mpe-cp01-style-audit-EXP29-CP09.md; not committed",
+      "markdown_sha256": "153a42f999165bf5766523b2b50ef497aecafba0ef5fb2f356b182d8c9723c4a"
+    },
+    "files_created_by_cp0_1": [
+      "docs/experiments/STYLE_DNA_ENGINE_CONSOLIDATION.md",
+      "docs/experiments/STYLE_DNA_ENGINE_CONSOLIDATION_MAP.json"
+    ]
+  },
+  "authority_and_method": {
+    "canonical_status_source": "Current checkout experiments/EXPERIMENT_REGISTRY.json and its in-checkout task/results files.",
+    "pr_handling": "GitHub PR branches/diffs are explicitly unmerged evidence unless merged_at is present; they do not override current canonical checkout state.",
+    "missing_sources": "Mark UNVERIFIED/blocked. Do not infer that missing means never existed or fabricate a result.",
+    "bootstrap_semantics": "FRESH means the temporary derived packet matched its current source digests/rebuild. It does not authorize execution or make unrelated PR content canonical.",
+    "scope": "Inventory all 36 records whose registry status is PLANNED, HOLD, READY_TO_TEST or PARTIAL; read relevant local tasks/results/evidence and inspect related GitHub PR state."
+  },
+  "experiments": [
+    {
+      "experiment_id": "EXP-ALEXANDRIA",
+      "name": "Firecrawl Alexandria source discovery",
+      "owning_project": "Murat AI Orchestrator",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-09-23",
+      "experiment_path": "docs/experiments/alexandria/README.md",
+      "task_path_checkout_state": "MISSING_EXTERNAL_SOURCE",
+      "registry_result_summary": "Planned only: no dependency, credential, runtime integration, or production route has been added.",
+      "registry_next_action": "Execute the isolated five-task comparison and record per-run evidence in the owning repository.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/Murat-AI-Orchestrator/blob/experiment/alexandria-source-discovery/docs/experiments/alexandria/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/Murat-AI-Orchestrator/pull/12"
+      ],
+      "audited_evidence_state": "UNVERIFIED_EXTERNAL_ACCESS",
+      "reviewed_refs": [],
+      "related_pr_numbers": [],
+      "notes": [
+        "Registry task path is absent in this checkout.",
+        "Murat-AI-Orchestrator PR #12/repository returned GitHub integration 403; task/results and PR state could not be verified."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No demonstrated Style DNA relationship; do not infer project/repo result."
+      }
+    },
+    {
+      "experiment_id": "EXP-RANKCONTROL",
+      "name": "RankControl AI visibility",
+      "owning_project": "Murat House",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-09-23",
+      "experiment_path": "src/content/experiments/rankcontrol-ai-visibility.md",
+      "task_path_checkout_state": "MISSING_EXTERNAL_SOURCE",
+      "registry_result_summary": "Draft plan only: no registration or live measurement has occurred; result is inconclusive.",
+      "registry_next_action": "After owner registration, run and record the first fixed-query baseline on the live Murat House site.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/Murat-house/blob/experiment/rankcontrol-ai-visibility/src/content/experiments/rankcontrol-ai-visibility.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/Murat-house/pull/23"
+      ],
+      "audited_evidence_state": "UNVERIFIED_EXTERNAL_ACCESS",
+      "reviewed_refs": [],
+      "related_pr_numbers": [],
+      "notes": [
+        "Registry task path is absent in this checkout.",
+        "Murat-house PR #23/repository returned GitHub integration 403; task/results and PR state could not be verified."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No demonstrated Style DNA relationship; do not infer live measurement."
+      }
+    },
+    {
+      "experiment_id": "EXP-09",
+      "name": "Personalized Assessment Engine v0",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "HOLD",
+      "registry_updated_at": "2026-09-30",
+      "experiment_path": "CODEX_PERSONALIZED_ASSESSMENT_ENGINE_V0_EXPERIMENT.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "STATUS: HOLD; RESULT: SOURCE_OF_TRUTH_MISSING; REPRODUCIBLE: NO. Closed as non-reproducible; historical RUN-09 remains REWORK. Stage-2 was not rerun.",
+      "registry_next_action": "No further EXP-09 implementation/reconstruction unless the original source repository and frozen artifacts are independently recovered.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/STATUS.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/64dd9ebe22f1461c36461e1fa21165e3c79cc725/experiments/exp-09/recovery-2026-09-30/SOURCE_OF_TRUTH_MAP.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/64dd9ebe22f1461c36461e1fa21165e3c79cc725/experiments/exp-09/recovery-2026-09-30/RECOVERY_HASHES.txt"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/44"
+      ],
+      "audited_evidence_state": "SOURCE_OF_TRUTH_MISSING",
+      "reviewed_refs": [
+        "CODEX_PERSONALIZED_ASSESSMENT_ENGINE_V0_EXPERIMENT.md",
+        "docs/evaluations/PERSONALIZED_ASSESSMENT_ENGINE_V0.md",
+        "evidence/stage2/RUN-09_REPORT.json",
+        "evidence/stage2/RUN-09_EXPERIMENT_RECORD.json",
+        "experiments/exp-09/recovery-2026-09-30/SOURCE_OF_TRUTH_MAP.md",
+        "experiments/exp-09/recovery-2026-09-30/RECOVERY_HASHES.txt"
+      ],
+      "related_pr_numbers": [
+        44
+      ],
+      "notes": [
+        "Historic RUN-09 is REWORK; recovery concludes SOURCE_OF_TRUTH_MISSING / REPRODUCIBLE=NO. Implementation, 12 frozen inputs, canonical state and per-case outputs were not recovered.",
+        "PR #44 is merged boundary closeout, not recovered experiment implementation."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No style-engine evidence; reconstruction is prohibited absent original source/artifacts."
+      }
+    },
+    {
+      "experiment_id": "EXP-10",
+      "name": "Munder Difflin controlled pilot",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "HOLD",
+      "registry_updated_at": "2026-09-21",
+      "experiment_path": "docs/evaluations/MUNDER_DIFFLIN_EVALUATION.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "Blocked before role execution because the adapter exited immediately; only reuse-pattern analysis is supported.",
+      "registry_next_action": "Do not retry until the Windows Codex-adapter failure has a scoped remedy.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/evidence/stage2/RUN-10_REPORT.json"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "HOLD_EXECUTION_BLOCKED",
+      "reviewed_refs": [
+        "docs/evaluations/MUNDER_DIFFLIN_EVALUATION.md",
+        "evidence/stage2/RUN-10_REPORT.json"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "RUN-10 report: 0/3 roles reached a working terminal; adapter exited before task execution. Only reuse-pattern analysis is supported."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-13",
+      "name": "Low-cost evaluation harness",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "READY_TO_TEST",
+      "registry_updated_at": "2026-10-10",
+      "experiment_path": "docs/experiments/EXP-13_LOW_COST_EVALUATION_HARNESS.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "Harness and usage adapters exist; no Pilot Batch 1 runs have executed.",
+      "registry_next_action": "Run docs/experiments/EXP-13_CLOUDFLARE_RELAY_PREFLIGHT.md. First prove real Wrangler/Cloudflare access using existing Cloudflare deployment patterns; then deploy a health-only temporary relay. Stop at OWNER_SECRET_REQUIRED before installing the OpenCode Go credential. Pilot Batch 1 remains forbidden.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/evidence/exp-13/PILOT_BATCH1_PRE_REGISTRATION.json",
+        "docs/experiments/EXP-13_OPENCODE_GO_PREFLIGHT.md",
+        "docs/experiments/EXP-13_ARENA_SECRET_PREFLIGHT.md",
+        "docs/experiments/EXP-13_CLOUDFLARE_RELAY_PREFLIGHT.md"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "UNMERGED_ATTEMPT_BLOCKED_NO_EXECUTION",
+      "reviewed_refs": [
+        "docs/experiments/EXP-13_LOW_COST_EVALUATION_HARNESS.md",
+        "docs/experiments/EXP-13_OPENCODE_GO_PREFLIGHT.md",
+        "docs/experiments/EXP-13_ARENA_SECRET_PREFLIGHT.md",
+        "docs/experiments/EXP-13_CLOUDFLARE_RELAY_PREFLIGHT.md",
+        "PR #43 diff: experiments/exp-13/FINDINGS.md and evidence/exp-13/PILOT_BATCH1_ATTEMPT_2026-09-30/ATTEMPT_REPORT.json",
+        "PR #90 evidence/exp-13/arena-secret-preflight/",
+        "PR #92 evidence/exp-13/cloudflare-relay-preflight/"
+      ],
+      "related_pr_numbers": [
+        43,
+        90,
+        92
+      ],
+      "notes": [
+        "PR #43 is OPEN/DIRTY: 18/18 entries attempted through pre-execution checks; 15 blocked without real usage records, 3 T-008 human-review escalations, 0 execution. It is not merged.",
+        "PR #90 is OPEN: NO_SUPPORTED_SECRET_MECHANISM; provider credential field/endpoint unknown, egress UNVERIFIED.",
+        "PR #92 is OPEN: CLOUDFLARE_AUTH_MISSING; api.cloudflare.com and *.workers.dev blocked from the runtime; no Worker deployed.",
+        "Current checkout registry remains READY_TO_TEST with a relay-preflight next action; this conflicts with unmerged attempt/preflight evidence. Do not rerun Pilot Batch 1 or treat this unmerged evidence as canonical."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship; maintain EXP-13 evidence/usage gates."
+      }
+    },
+    {
+      "experiment_id": "EXP-COMPUTE-BUDGET",
+      "name": "Compute Budget Gate",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "HOLD",
+      "registry_updated_at": "2026-08-21",
+      "experiment_path": "experiments/compute-budget",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "Retrospective validation passed but historical telemetry is insufficient for promotion beyond experimental status.",
+      "registry_next_action": "Collect 5–10 observed usage records and rerun the retrospective evaluation.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/COMPUTE_BUDGET_VALIDATION_REPORT.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/3"
+      ],
+      "audited_evidence_state": "HOLD_NO_OBSERVED_TELEMETRY",
+      "reviewed_refs": [
+        "COMPUTE_BUDGET_VALIDATION_REPORT.md",
+        "docs/COMPUTE_BUDGET_GATE.md",
+        "experiments/compute-budget/validation_runs.json"
+      ],
+      "related_pr_numbers": [
+        3
+      ],
+      "notes": [
+        "Validation report records 0 observed costs; all five selected historical runs are unobserved. No range-hit/error metric is computable.",
+        "Local compute-budget directory contains only validation_runs.json; PR #3 remains OPEN/DRAFT/DIRTY."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship; do not describe unobserved budget/cost as measured."
+      }
+    },
+    {
+      "experiment_id": "EXP-STAGE3-SYNTHETIC",
+      "name": "Synthetic Stakeholder Evaluation",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "HOLD",
+      "registry_updated_at": "2026-08-21",
+      "experiment_path": "docs/experiments/STAGE3_SYNTHETIC_STAKEHOLDER_EVALUATION.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "Explicitly deferred; no Stage 3 execution evidence exists.",
+      "registry_next_action": "Complete EXP-12 prospective validation and the Stage 2 review before starting any Stage 3 experiment.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/experiments/STAGE3_SYNTHETIC_STAKEHOLDER_EVALUATION.md"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "DEFERRED_NO_EXECUTION",
+      "reviewed_refs": [
+        "docs/experiments/STAGE3_SYNTHETIC_STAKEHOLDER_EVALUATION.md"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "Explicitly deferred until EXP-12 prospective validation and Stage-2 review/architecture decision. No Stage-3 execution evidence."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-17",
+      "name": "PrivetMaket backend recon",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "HOLD",
+      "registry_updated_at": "2026-09-29",
+      "experiment_path": "experiments/privetmaket-backend-recon",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "Public route/product architecture, PMplanner relationship, pricing/export/order workflow and reuse candidates documented. Exact API, framework, headers and storage remain unknown because no browser Network trace was available.",
+      "registry_next_action": "If needed, capture a redacted anonymous browser Network manifest only; do not submit forms or cross authentication boundary.",
+      "registry_evidence_links": [
+        "experiments/privetmaket-backend-recon/FINDINGS.md",
+        "experiments/privetmaket-backend-recon/manifest.json"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "PARTIAL_NETWORK_CAPTURE_BLOCKED",
+      "reviewed_refs": [
+        "experiments/privetmaket-backend-recon/README.md",
+        "experiments/privetmaket-backend-recon/FINDINGS.md",
+        "experiments/privetmaket-backend-recon/manifest.json",
+        "experiments/privetmaket-backend-recon/REUSE_CANDIDATES.md"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "Public route/product architecture is documented; exact network/API trace remains unknown because browser DevTools/HAR capture was blocked. No authentication boundary crossed."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-21",
+      "name": "EasyKitchen / SketchUp production backend",
+      "owning_project": "MebelFlow AI",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-10-02",
+      "experiment_path": "experiments/exp-21-easykitchen-sketchup-production-backend",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "Planned. Primary disposition EXPERIMENT. MPE-only research; no MebelFlow production integration, source-of-truth change, arbitrary code execution, or new repository is authorized.",
+      "registry_next_action": "Perform focused technical reconnaissance of SketchUp Ruby + EasyKitchen automation and licensing, then freeze the first minimal straight-kitchen fixture before writing an adapter.",
+      "registry_evidence_links": [
+        "experiments/exp-21-easykitchen-sketchup-production-backend/README.md"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "PLANNED_NO_RESULTS",
+      "reviewed_refs": [
+        "experiments/exp-21-easykitchen-sketchup-production-backend/README.md",
+        "experiments/exp-21-easykitchen-sketchup-production-backend/SUBTASKS.md"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "Recon/Windows SketchUp-EasyKitchen bench is planned; no production integration or result evidence."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_FURNITURE_DOMAIN",
+        "note": "Related product domain only; style metadata cannot replace geometry, BOM, manufacturing rules or source-of-truth contracts."
+      }
+    },
+    {
+      "experiment_id": "EXP-22",
+      "name": "Colibri local inference / Brio routing",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "HOLD",
+      "registry_updated_at": "2026-10-10",
+      "experiment_path": "experiments/exp-22-colibri-local-inference",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "PARTIAL / HOLD (2026-10-09). CP-01..CP-03 executed: structural decision path proven (66/66 HTTP 200, 0 malformed constrained outputs, 22/22 deterministic, 7-13 ms at ~48 MB RSS); released-weight decision quality NOT measured (checkpoint unavailable in sandbox). Next: bounded released-weight quality run; CP-01..CP-03 must not be repeated; no production integration authorized.",
+      "registry_next_action": "Bounded released-weight quality run: execute the frozen CP-01/CP-02 fixtures against the released 842 MB Laya checkpoint on a weights-available suitable machine (>= 8 GB RAM) and record accuracy/determinism/latency before any adapter work. CP-01..CP-03 must not be repeated; no production integration is authorized.",
+      "registry_evidence_links": [
+        "experiments/exp-22-colibri-local-inference/README.md",
+        "experiments/exp-22-colibri-local-inference/ARENA_TASK.md",
+        "experiments/exp-22-colibri-local-inference/FINDINGS.md",
+        "experiments/exp-22-colibri-local-inference/RESULTS.md"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "PARTIAL_RELEASED_WEIGHT_QUALITY_UNMEASURED",
+      "reviewed_refs": [
+        "experiments/exp-22-colibri-local-inference/README.md",
+        "experiments/exp-22-colibri-local-inference/ARENA_TASK.md",
+        "experiments/exp-22-colibri-local-inference/FINDINGS.md",
+        "experiments/exp-22-colibri-local-inference/RESULTS.md",
+        "experiments/exp-22-colibri-local-inference/evidence/cp01-results.json",
+        "experiments/exp-22-colibri-local-inference/evidence/cp02-results.json",
+        "experiments/exp-22-colibri-local-inference/evidence/cp03-results.json"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "CP-01..CP-03 executed; structural path was tested, but decision quality on released weights was not measured. Next is the bounded weights-available quality run; CP-01..03 must not repeat."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "Not Style DNA evidence."
+      }
+    },
+    {
+      "experiment_id": "EXP-26",
+      "name": "TencentDB Agent Memory component extraction",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PARTIAL",
+      "registry_updated_at": "2026-10-06",
+      "experiment_path": "experiments/exp-26-tencentdb-agent-memory-components",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "PARTIAL / ADOPT_WITH_CHANGES at pattern level only. On four frozen EXP-15 cases, all arms recalled 4/4 decisions and constraints with zero false positives or retrieval source-document reads; symbolic packet B used 51.1% fewer bytes and L2 scenario card C 41.7% fewer initial bytes than current memory A. B did not test raw tool-log compaction; C optional full-detail loading exceeded A. All 16 provenance paths exist but only 15/16 line anchors are in range (inherited MEM-MPE-006 RUN-12 #L41 defect). No platform, database, vector store, service, autonomous write, Router change, or production integration adopted.",
+      "registry_next_action": "Closed at bounded component extraction. No production integration or follow-on checkpoint is authorized by this result.",
+      "registry_evidence_links": [
+        "experiments/exp-26-tencentdb-agent-memory-components/README.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/ARENA_TASK.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/UPSTREAM_AUDIT.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/COMPONENT_MAP.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/FIXED_CASES.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/RESULTS.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/evidence/comparison.json",
+        "experiments/exp-26-tencentdb-agent-memory-components/evidence/comparison.log",
+        "https://github.com/TencentCloud/TencentDB-Agent-Memory"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "PARTIAL_NARROW_MEMORY_PATTERN_RESULT",
+      "reviewed_refs": [
+        "experiments/exp-26-tencentdb-agent-memory-components/README.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/ARENA_TASK.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/COMPONENT_MAP.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/RESULTS.md",
+        "experiments/exp-26-tencentdb-agent-memory-components/evidence/comparison.json"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "Four frozen cases; 4/4 decisions/constraints recalled, zero false positives; B used 51.1% fewer bytes, C used 41.7% fewer initial bytes; not production integration."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "Memory patterns are outside Style DNA; no profile engine was tested."
+      }
+    },
+    {
+      "experiment_id": "EXP-30",
+      "name": "Cinematic Scene Continuity",
+      "owning_project": "AI-serial-V2",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/cinematic-scene-continuity-2026-10-08/TASK.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/3bc3166750e71206b731feaf04128a109bb3cb1b/experiments/cinematic-scene-continuity-2026-10-08/TASK.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/56"
+      ],
+      "audited_evidence_state": "PLANNED_NOT_RUN",
+      "reviewed_refs": [
+        "experiments/cinematic-scene-continuity-2026-10-08/TASK.md"
+      ],
+      "related_pr_numbers": [
+        56
+      ],
+      "notes": [
+        "A/B scene-continuity proposal only; no generation or measured result."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_MOTION_STYLE",
+        "note": "Potential later comparison input; not an executed style-profile or continuity result."
+      }
+    },
+    {
+      "experiment_id": "EXP-31",
+      "name": "Text-to-CAD DXF manufacturing",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/text-to-cad/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/920dceb028cc055d470fc2ce422b6c6a7faad0c0/experiments/text-to-cad/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/58"
+      ],
+      "audited_evidence_state": "QUEUED_NOT_EXECUTED",
+      "reviewed_refs": [
+        "experiments/text-to-cad/README.md"
+      ],
+      "related_pr_numbers": [
+        58
+      ],
+      "notes": [
+        "Manufacturing-oriented DXF proposal; no artifact/CAM validation or result."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "CAD geometry/manufacturing is not a transferable style-profile proof."
+      }
+    },
+    {
+      "experiment_id": "EXP-32",
+      "name": "Refero Styles Rich Message",
+      "owning_project": "Business Discovery",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/refero-styles-design-md/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/9b1c7e58c77ad58f4d0a9fe5f88f28b1a0a9fb68/experiments/refero-styles-design-md/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/59"
+      ],
+      "audited_evidence_state": "PLANNED_NOT_EXECUTED",
+      "reviewed_refs": [
+        "experiments/refero-styles-design-md/README.md"
+      ],
+      "related_pr_numbers": [
+        59
+      ],
+      "notes": [
+        "One Business Discovery Rich Message; project-local DESIGN.md A/B, existing tokens and mobile/a11y QA. PR #59 OPEN/CLEAN."
+      ],
+      "style_dna_relevance": {
+        "class": "DIRECT_WEB_DESIGN_OVERLAP",
+        "note": "Do not duplicate this already planned web-profile experiment under Style DNA."
+      }
+    },
+    {
+      "experiment_id": "EXP-33",
+      "name": "REA reconnaissance",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/rea-recon-intake/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/82dc393a0400ada70cde592c143e82d3208bf0b6/experiments/rea-recon-intake/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/60"
+      ],
+      "audited_evidence_state": "QUEUED_NOT_RUN",
+      "reviewed_refs": [
+        "experiments/rea-recon-intake/README.md"
+      ],
+      "related_pr_numbers": [
+        60
+      ],
+      "notes": [
+        "Read-only lawful capture candidate only; no execution/evidence. PR #60 OPEN/DRAFT/DIRTY."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-35",
+      "name": "Crisp Diagrams",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/exp-35-crisp-diagrams/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/25c8c37673d17e28680c627b5d6a913c8d2e60ab/experiments/exp-35-crisp-diagrams/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/98"
+      ],
+      "audited_evidence_state": "PLANNED_REGISTRATION_ONLY",
+      "reviewed_refs": [
+        "experiments/exp-35-crisp-diagrams/README.md"
+      ],
+      "related_pr_numbers": [
+        98
+      ],
+      "notes": [
+        "Crisp Diagrams versus existing Mermaid path is planned only. PR #98 OPEN/DRAFT/DIRTY branch registry still claims EXP-30 and exp-30 path; canonical checkout says EXP-35."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_DIAGRAM_STYLE",
+        "note": "Separate diagram workflow; do not transfer unresolved brand/assets or treat draft PR as canonical."
+      }
+    },
+    {
+      "experiment_id": "EXP-36",
+      "name": "WaveSpeed evaluation series",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/wavespeed-evaluation/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/089e2873ced13893d0dc7282e187811f472f7b5a/experiments/wavespeed-evaluation/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/102"
+      ],
+      "audited_evidence_state": "PLANNED_ALL_TEN_TRIALS_NOT_RUN",
+      "reviewed_refs": [
+        "experiments/wavespeed-evaluation/README.md"
+      ],
+      "related_pr_numbers": [
+        102
+      ],
+      "notes": [
+        "Ten W01-W10 hypotheses all PLANNED/NOT_RUN. PR #102 CLOSED without merge on 2026-11-20."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_MEDIA_PROVIDER",
+        "note": "Media/tooling candidate only; no verified capability, quota or price evidence."
+      }
+    },
+    {
+      "experiment_id": "EXP-37",
+      "name": "HtmlVR Seven Minutes",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/exp-37-htmlvr-seven-minutes/ARENA_TASK.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/da885e39a701f6fe8facc11e12d46bce361409bf/experiments/exp-37-htmlvr-seven-minutes/ARENA_TASK.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/103"
+      ],
+      "audited_evidence_state": "PLANNED_NOT_EXECUTED",
+      "reviewed_refs": [
+        "experiments/exp-37-htmlvr-seven-minutes/ARENA_TASK.md"
+      ],
+      "related_pr_numbers": [
+        103
+      ],
+      "notes": [
+        "HtmlVR isolated renderer comparison planned only. PR #103 OPEN/DRAFT/DIRTY branch registry uses EXP-31 and exp-31 path; current registry uses EXP-37/exp-37 path."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_MOTION_RENDER",
+        "note": "Use EXP-24 as baseline; do not create a second media pipeline."
+      }
+    },
+    {
+      "experiment_id": "EXP-38",
+      "name": "OpenMuse component evaluation",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PARTIAL",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/exp-38-openmuse-component-evaluation/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PARTIAL: CP-01 read-only investigation PASS from source PR #105; remaining checkpoints are NOT_AUTHORIZED.",
+      "registry_next_action": "Preserve the CP-01 result and its five evidence files; do not start later checkpoints.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/4a798f4/experiments/exp-38-openmuse-component-evaluation/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/104"
+      ],
+      "audited_evidence_state": "PARTIAL_CP01_REPORTED_UNMERGED_CP02_PLUS_NOT_AUTHORIZED",
+      "reviewed_refs": [
+        "experiments/exp-38-openmuse-component-evaluation/README.md",
+        "PR #105: experiments/exp-32-openmuse-component-evaluation/CP-01_REPORT.md",
+        "PR #104 branch registry"
+      ],
+      "related_pr_numbers": [
+        104,
+        105
+      ],
+      "notes": [
+        "Current registry says CP-01 read-only PASS and CP-02..05 NOT_AUTHORIZED; local checkout lacks the report. PR #105 report is OPEN/CLEAN under old exp-32 path; PR #104 OPEN/DRAFT/DIRTY also labels OpenMuse EXP-32."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_INTERACTION_ORCHESTRATION",
+        "note": "Not a visual-style experiment; do not claim unmerged CP-01 branch evidence as integrated or proceed to later checkpoints."
+      }
+    },
+    {
+      "experiment_id": "EXP-39",
+      "name": "Arena coding-quality series",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/arena-coding-quality-2026-10/01-poteto-agent-verification.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/fb7ba76/experiments/arena-coding-quality-2026-10/01-poteto-agent-verification.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/106"
+      ],
+      "audited_evidence_state": "PLANNED_NO_RESULTS",
+      "reviewed_refs": [
+        "experiments/arena-coding-quality-2026-10/01-poteto-agent-verification.md"
+      ],
+      "related_pr_numbers": [
+        106
+      ],
+      "notes": [
+        "Parent coding-quality series; first track read, no execution result. PR #106 OPEN/DRAFT/CLEAN."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-40",
+      "name": "Seedance 2.5 prompt evaluation",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/exp-40-seedance-25-prompt-evaluation/ARENA_TASK.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/afa3c41/experiments/exp-40-seedance-25-prompt-evaluation/ARENA_TASK.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/107"
+      ],
+      "audited_evidence_state": "PLANNED_NO_GENERATION",
+      "reviewed_refs": [
+        "experiments/exp-40-seedance-25-prompt-evaluation/ARENA_TASK.md"
+      ],
+      "related_pr_numbers": [
+        107
+      ],
+      "notes": [
+        "Read-only prompt/source CP-01 planned; generation explicitly not run. PR #107 OPEN/DRAFT/DIRTY branch registry says EXP-33/exp-33 path; current registry says EXP-40."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_VIDEO_PROMPT_STYLE",
+        "note": "Possible future media comparison, not measured style performance; no API/model calls."
+      }
+    },
+    {
+      "experiment_id": "EXP-41",
+      "name": "Harness² self-improvement lab",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/harness2-self-improvement/EXPERIMENT_PLAN.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/b4b2b0c/experiments/harness2-self-improvement/EXPERIMENT_PLAN.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/113"
+      ],
+      "audited_evidence_state": "PROPOSED_DESIGN_ONLY",
+      "reviewed_refs": [
+        "experiments/harness2-self-improvement/EXPERIMENT_PLAN.md"
+      ],
+      "related_pr_numbers": [
+        113
+      ],
+      "notes": [
+        "Harness² design specifies isolation and protected oracles; no upstream execution. PR #113 OPEN/DRAFT/CLEAN."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-42",
+      "name": "OpenViking context retrieval",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/exp-42-openviking-context-evaluation/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/af14b78/experiments/exp-42-openviking-context-evaluation/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/116"
+      ],
+      "audited_evidence_state": "PROPOSAL_NO_EXECUTION_INTERNAL_STATUS_MISMATCH",
+      "reviewed_refs": [
+        "experiments/exp-42-openviking-context-evaluation/README.md"
+      ],
+      "related_pr_numbers": [
+        116
+      ],
+      "notes": [
+        "README says not registered as an active experiment while canonical registry and PR #116 list EXP-42 PLANNED. No benchmark. PR #116 OPEN/DRAFT/CLEAN."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "Context retrieval, not style extraction; reconcile status before relying on it."
+      }
+    },
+    {
+      "experiment_id": "EXP-43",
+      "name": "Nodecode Lisp Cells portability",
+      "owning_project": "Murat Project Engineer",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/exp-43-nodecode-lisp-portability/README.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/6efdde6/experiments/exp-43-nodecode-lisp-portability/README.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/118"
+      ],
+      "audited_evidence_state": "PLANNED_NO_INTEGRATION",
+      "reviewed_refs": [
+        "experiments/exp-43-nodecode-lisp-portability/README.md"
+      ],
+      "related_pr_numbers": [
+        118
+      ],
+      "notes": [
+        "Research-only proposal, no installation/run. PR #118 OPEN/DRAFT/DIRTY branch registry uses EXP-30/exp-30 path; current registry uses EXP-43."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-44",
+      "name": "AI Process Discovery",
+      "owning_project": "Grand Mebel Document Control",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "experiments/EXP-44_AI_PROCESS_DISCOVERY.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/af910cb/experiments/EXP-44_AI_PROCESS_DISCOVERY.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/119"
+      ],
+      "audited_evidence_state": "PLANNED_NO_EXECUTION",
+      "reviewed_refs": [
+        "experiments/EXP-44_AI_PROCESS_DISCOVERY.md"
+      ],
+      "related_pr_numbers": [
+        119
+      ],
+      "notes": [
+        "Read-only process discovery plan; no cases. PR #119 OPEN/DRAFT/DIRTY branch registry uses EXP-30 path/ID; current registry uses EXP-44."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-45",
+      "name": "MCC bounded agents / Arena / Survival",
+      "owning_project": "Murat Control Center",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "docs/experiments/EXP-45-MCC-BOUNDED-AGENTS-2026-10-29.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/c946e50/docs/experiments/EXP-45-MCC-BOUNDED-AGENTS-2026-10-29.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/120"
+      ],
+      "audited_evidence_state": "PLANNED_NOT_AUTHORIZED",
+      "reviewed_refs": [
+        "docs/experiments/EXP-45-MCC-BOUNDED-AGENTS-2026-10-29.md"
+      ],
+      "related_pr_numbers": [
+        120
+      ],
+      "notes": [
+        "Document explicitly prohibits execution until separate authorization. PR #120 CLOSED without merge 2026-11-20."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-46",
+      "name": "HackerTube Evidence-Method Discovery",
+      "owning_project": "Business Discovery",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-02",
+      "experiment_path": "docs/experiments/EXP-46-HACKERTUBE-INTAKE.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: canonical FIFO registration only; no experiment result is claimed.",
+      "registry_next_action": "Registration only: do not execute, merge, deploy, or change production without a separately authorized checkpoint.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/4829e0270c292e5233e1982da1e83261f0e22a78/docs/experiments/EXP-46-HACKERTUBE-INTAKE.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/125"
+      ],
+      "audited_evidence_state": "PROPOSED_RESEARCH_NOT_STARTED",
+      "reviewed_refs": [
+        "docs/experiments/EXP-46-HACKERTUBE-INTAKE.md"
+      ],
+      "related_pr_numbers": [
+        125
+      ],
+      "notes": [
+        "Intake only; no substantive source collection. PR #125 OPEN/DRAFT/CLEAN."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-47",
+      "name": "Skill Multik explainer-video component evaluation",
+      "owning_project": "AI Serial Studio",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-19",
+      "experiment_path": "docs/experiments/EXP-47-SKILL-MULTIK-INTAKE.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED: FIFO number checked against current registry and open PR queue; no experiment run or adoption claimed.",
+      "registry_next_action": "Registration only; obtain separate authorization for read-only CP-01 upstream/security/overlap audit. No installation, spending, media generation, merge or deploy.",
+      "registry_evidence_links": [
+        "https://github.com/artemiimillier/skill-multik",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/REUSABLE_DERIVED_ARTIFACT_PATTERN.md"
+      ],
+      "registry_pr_or_issue_links": [],
+      "audited_evidence_state": "PLANNED_REGISTRATION_ONLY_CP01_NOT_RUN",
+      "reviewed_refs": [
+        "docs/experiments/EXP-47-SKILL-MULTIK-INTAKE.md",
+        "docs/REUSABLE_DERIVED_ARTIFACT_PATTERN.md"
+      ],
+      "related_pr_numbers": [],
+      "notes": [
+        "CP-01 upstream/security/overlap audit itself needs separate authorization; no install, spend or media generation."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_MOTION_GRAPHICS",
+        "note": "Must compare with completed EXP-23/24 and planned EXP-30/36/40; not a new video pipeline."
+      }
+    },
+    {
+      "experiment_id": "EXP-48",
+      "name": "Agent delivery and request identification",
+      "owning_project": "AI Agent Delivery & Search Visibility",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-20",
+      "experiment_path": "experiments/exp-48-delivery-identification",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "PLANNED. No observations collected.",
+      "registry_next_action": "Await separate owner authorization and agreed budget before research execution.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/adf7ab95e67edde21a71c8c8acdf37fbff4e8221/docs/ai-agent-delivery/proposal-1.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/134"
+      ],
+      "audited_evidence_state": "PLANNED_CANONICAL_PR140_PARTIAL_UNMERGED",
+      "reviewed_refs": [
+        "experiments/exp-48-delivery-identification/README.md",
+        "experiments/exp-48-delivery-identification/ARENA_TASK.md",
+        "PR #140: evidence/cp-01/arena/RESULT.md",
+        "PR #140: evidence/cp-01/RECORD.md",
+        "PR #134: docs/ai-agent-delivery/RESEARCH_MASTER.md and proposal-1.md"
+      ],
+      "related_pr_numbers": [
+        134,
+        140
+      ],
+      "notes": [
+        "Canonical registry remains PLANNED/no observations. PR #140 OPEN/CLEAN reports 16/16 visible fact fields and 42.2% fewer bytes for Markdown, but prompt/language/client/region and raw byte/elapsed-time evidence gaps keep CP-01 PARTIAL and closure blocked. PR #134 is OPEN/DRAFT/CLEAN umbrella intake."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_WEB_CONTENT_FORMAT",
+        "note": "HTML/Markdown factual extraction is not visual/design-style extraction."
+      }
+    },
+    {
+      "experiment_id": "EXP-49",
+      "name": "Furniture estimate accuracy and tool access",
+      "owning_project": "AI Agent Delivery & Search Visibility",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-20",
+      "experiment_path": "experiments/exp-49-estimate-tools",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "PLANNED. No observations collected.",
+      "registry_next_action": "Await separate owner authorization and agreed budget before research execution.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/adf7ab95e67edde21a71c8c8acdf37fbff4e8221/docs/ai-agent-delivery/proposal-2.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/134"
+      ],
+      "audited_evidence_state": "PLANNED_PR141_PREPARATION_PARTIAL_NOT_RUN",
+      "reviewed_refs": [
+        "experiments/exp-49-estimate-tools/README.md",
+        "PR #141: experiments/exp-49-estimate-tools/benchmark/READINESS.md",
+        "PR #141: benchmark/COMMERCIAL.md",
+        "PR #141: benchmark/MEASUREMENT.md",
+        "PR #141: experiments/exp-49-estimate-tools/verify.json",
+        "PR #134: docs/ai-agent-delivery/proposal-2.md"
+      ],
+      "related_pr_numbers": [
+        134,
+        141
+      ],
+      "notes": [
+        "PR #141 OPEN/DRAFT/CLEAN prepares 50 synthetic cases (32 conditional numeric, 18 negative) and offline arithmetic checks; status PARTIAL/NOT RUN. Commercial source/contract approval, client telemetry and owner authorization remain blockers. FRESH on PR branch does not authorize model execution."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "Pricing/material facts must remain out of any style profile."
+      }
+    },
+    {
+      "experiment_id": "EXP-50",
+      "name": "Search citation attribution and business value",
+      "owning_project": "AI Agent Delivery & Search Visibility",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-11-20",
+      "experiment_path": "experiments/exp-50-citation-value",
+      "task_path_checkout_state": "PRESENT_DIRECTORY",
+      "registry_result_summary": "PLANNED. No observations collected.",
+      "registry_next_action": "Await separate owner authorization and agreed budget before research execution.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/adf7ab95e67edde21a71c8c8acdf37fbff4e8221/docs/ai-agent-delivery/proposal-3.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/134"
+      ],
+      "audited_evidence_state": "PLANNED_NO_MEASUREMENTS",
+      "reviewed_refs": [
+        "experiments/exp-50-citation-value/README.md",
+        "PR #134: docs/ai-agent-delivery/proposal-3.md"
+      ],
+      "related_pr_numbers": [
+        134
+      ],
+      "notes": [
+        "Citation/business-value intake only; no measurement evidence. PR #134 OPEN/DRAFT/CLEAN."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship."
+      }
+    },
+    {
+      "experiment_id": "EXP-51",
+      "name": "OpenReply Instagram lead routing benchmark",
+      "owning_project": "Salamat Mebel",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-12-08",
+      "experiment_path": "docs/experiments/SM-OPENREPLY-20261122-INTAKE.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "registry_next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-51-openreply-20261208/docs/experiments/SM-OPENREPLY-20261122-INTAKE.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/142"
+      ],
+      "audited_evidence_state": "REGISTRY_TASK_PATH_MISSING_UNMERGED_DRAFT_UNNUMBERED",
+      "reviewed_refs": [
+        "experiments/EXPERIMENT_REGISTRY.json:EXP-51",
+        "PR #142: docs/experiments/SM-OPENREPLY-20261122-INTAKE.md"
+      ],
+      "related_pr_numbers": [
+        142
+      ],
+      "notes": [
+        "Registry says PLANNED and points at a missing checkout file; #142 OPEN/DRAFT/CLEAN calls itself UNNUMBERED/candidate EXP-51. No benchmark."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "No Style DNA relationship; reconcile registry/draft identity before merge."
+      }
+    },
+    {
+      "experiment_id": "EXP-52",
+      "name": "VidLab AI provider evaluation against existing video pipeline",
+      "owning_project": "AI Serial Studio",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-12-08",
+      "experiment_path": "docs/experiments/VIDLAB-20261123-INTAKE.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "registry_next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/register/exp-52-vidlab-20261208/docs/experiments/VIDLAB-20261123-INTAKE.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/143"
+      ],
+      "audited_evidence_state": "REGISTRY_TASK_PATH_MISSING_UNMERGED_DRAFT_UNNUMBERED",
+      "reviewed_refs": [
+        "experiments/EXPERIMENT_REGISTRY.json:EXP-52",
+        "PR #143: docs/experiments/VIDLAB-20261123-INTAKE.md"
+      ],
+      "related_pr_numbers": [
+        143
+      ],
+      "notes": [
+        "Registry says PLANNED and points at a missing checkout file; #143 OPEN/DRAFT/CLEAN calls itself UNNUMBERED/candidate EXP-52. No benchmark."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_VIDEO_PROVIDER",
+        "note": "Its own draft cross-references EXP-23/24/30/36/40/47; not a Style DNA result or separate pipeline authority."
+      }
+    },
+    {
+      "experiment_id": "EXP-53",
+      "name": "Fabivo MCP sheet cutting benchmark",
+      "owning_project": "Kupe Project",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-12-08",
+      "experiment_path": "docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "registry_next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "audited_evidence_state": "PLANNED_MERGED_INTAKE_NO_RUN",
+      "reviewed_refs": [
+        "docs/experiments/INTAKE-20261208-FABIVO-CUTTING.md"
+      ],
+      "related_pr_numbers": [
+        144
+      ],
+      "notes": [
+        "PR #144 merged 2026-12-07; synthetic Fabivo cutting benchmark remains planned, no execution."
+      ],
+      "style_dna_relevance": {
+        "class": "NONE",
+        "note": "Manufacturing sheet cutting, not Style DNA."
+      }
+    },
+    {
+      "experiment_id": "EXP-54",
+      "name": "Blender Furniture Agent and Forma module geometry benchmark",
+      "owning_project": "Kupe Project",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-12-08",
+      "experiment_path": "docs/experiments/INTAKE-20261208-BLENDER-FORMA.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "registry_next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/experiments/INTAKE-20261208-BLENDER-FORMA.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "audited_evidence_state": "PLANNED_MERGED_INTAKE_NO_RUN",
+      "reviewed_refs": [
+        "docs/experiments/INTAKE-20261208-BLENDER-FORMA.md"
+      ],
+      "related_pr_numbers": [
+        144
+      ],
+      "notes": [
+        "PR #144 merged; Blender/Forma fixed-geometry comparison remains planned, no execution."
+      ],
+      "style_dna_relevance": {
+        "class": "ADJACENT_3D_GEOMETRY",
+        "note": "Dimensional geometry is not style inference; preserve production geometry/BOM authority."
+      }
+    },
+    {
+      "experiment_id": "EXP-55",
+      "name": "Juice versus OpenPencil AI design benchmark",
+      "owning_project": "Kupe Project",
+      "registry_status": "PLANNED",
+      "registry_updated_at": "2026-12-08",
+      "experiment_path": "docs/experiments/INTAKE-20261208-AI-DESIGN-BENCHMARK.md",
+      "task_path_checkout_state": "PRESENT_FILE",
+      "registry_result_summary": "PLANNED; no benchmark executed, no measurements claimed. Historical chat labels not canonical.",
+      "registry_next_action": "Registration proposal only. Validate FIFO/schema/derived views and obtain separate owner authorization before CP-01 or any execution; do not merge or deploy automatically.",
+      "registry_evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/main/docs/experiments/INTAKE-20261208-AI-DESIGN-BENCHMARK.md"
+      ],
+      "registry_pr_or_issue_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+      ],
+      "audited_evidence_state": "PLANNED_MERGED_INTAKE_NO_RUN",
+      "reviewed_refs": [
+        "docs/experiments/INTAKE-20261208-AI-DESIGN-BENCHMARK.md"
+      ],
+      "related_pr_numbers": [
+        144
+      ],
+      "notes": [
+        "PR #144 merged 2026-12-07; no Juice/OpenPencil/Codex trial has run; Juice-first visual design rule remains."
+      ],
+      "style_dna_relevance": {
+        "class": "DIRECT_WEB_DESIGN_OVERLAP",
+        "note": "Direct Kupe UI overlap; do not duplicate under Style DNA or replace existing Juice-first instructions."
+      }
+    }
+  ],
+  "pull_request_snapshot": [
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "Add MPE Compute Budget Gate MVP",
+      "number": 3,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/3"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "DIRTY",
+      "title": "EXP-13: execute low-cost evaluation harness pilot batch 1",
+      "head": "arena/01a0f0e0-murat-project-engineer",
+      "head_sha": "edf1fee4f64a903758b59af941da574ee52cd886",
+      "number": 43,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/43"
+    },
+    {
+      "state": "MERGED",
+      "draft": false,
+      "merged_at": "2026-09-30T11:48:02Z",
+      "title": "EXP-09: close Stage-2 boundary findings",
+      "number": 44,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/44"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "DIRTY",
+      "title": "Experiment: Cinematic Scene Continuity for AI-serial",
+      "number": 56,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/56"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "DIRTY",
+      "title": "Arena: queue Text-to-CAD DXF manufacturing experiment",
+      "number": 58,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/58"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "CLEAN",
+      "title": "Arena: queue Refero Styles DESIGN.md Rich Message experiment",
+      "number": 59,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/59"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "[EXP-33] REA reconnaissance — partial, no adoption",
+      "number": 60,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/60"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "CLEAN",
+      "title": "EXP-13: record Arena secret injection preflight",
+      "number": 90,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/90"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "CLEAN",
+      "title": "EXP-13: Cloudflare relay preflight — RESULT: CLOUDFLARE_AUTH_MISSING",
+      "number": 92,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/92"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "docs(experiments): register EXP-30 Crisp Diagrams",
+      "number": 98,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/98"
+    },
+    {
+      "state": "CLOSED",
+      "draft": true,
+      "merged": false,
+      "closed_at": "2026-11-20T18:04:26Z",
+      "title": "experiments: register WaveSpeed evaluation series (10 planned trials)",
+      "number": 102,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/102"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "EXP-31: HtmlVR — тест монтажа сцен пилота «Семь минут»",
+      "number": 103,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/103"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "docs: register EXP-32 OpenMuse component evaluation",
+      "number": 104,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/104"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "CLEAN",
+      "title": "EXP-32 CP-01: OpenMuse upstream audit + reuse map (PASS; DO_NOT_ADOPT as system)",
+      "number": 105,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/105"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "docs: Arena coding quality experiments (5 tracks, 18 checkpoints)",
+      "number": 106,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/106"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "EXP-33: Seedance 2.5 prompt evaluation plan and Arena CP-01",
+      "number": 107,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/107"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "EXP: Harness² self-improvement lab — experiment series and CP-SI-01",
+      "number": 113,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/113"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "EXP-30 candidate: evaluate OpenViking context retrieval against EXP-29",
+      "number": 116,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/116"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "EXP-30: Nodecode Lisp Cells and portable LLM artifact research",
+      "number": 118,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/118"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "DIRTY",
+      "title": "EXP-30: register AI Process Discovery experiment",
+      "number": 119,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/119"
+    },
+    {
+      "state": "CLOSED",
+      "draft": true,
+      "merged": false,
+      "closed_at": "2026-11-20T18:04:30Z",
+      "title": "docs: prioritized MCC secure agents / Arena / Survival experiment + server ideas",
+      "number": 120,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/120"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "EXPERIMENT intake: HackerTube evidence-method discovery for Business Discovery",
+      "number": 125,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/125"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "docs: intake AI Agent Delivery & Search Visibility research program",
+      "number": 134,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/134"
+    },
+    {
+      "state": "OPEN",
+      "draft": false,
+      "merge_state": "CLEAN",
+      "title": "EXP-48/CP-01: preserve Arena evidence and independent PARTIAL review",
+      "number": 140,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/140"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "EXP-49: подготовка корпуса и проверка готовности",
+      "number": 141,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/141"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "docs: intake OpenReply Instagram lead automation (unnumbered)",
+      "number": 142,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/142"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "docs: VidLab AI provider evaluation intake (unnumbered)",
+      "number": 143,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/143"
+    },
+    {
+      "state": "MERGED",
+      "draft": false,
+      "merged_at": "2026-12-07T19:06:25Z",
+      "title": "docs: FIFO intake for Fabivo, Blender/Forma and Juice/OpenPencil (unnumbered)",
+      "number": 144,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/144"
+    },
+    {
+      "state": "OPEN",
+      "draft": true,
+      "merge_state": "CLEAN",
+      "title": "docs: FIFO intake Business Discovery zero-cost stack experiment; EXP-56 candidate only",
+      "number": 151,
+      "url": "https://github.com/Murkin1980/murat-project-engineer/pull/151"
+    }
+  ],
+  "external_access_blockers": [
+    {
+      "repository": "Murkin1980/Murat-AI-Orchestrator",
+      "number": 12,
+      "url": "https://github.com/Murkin1980/Murat-AI-Orchestrator/pull/12",
+      "state": "UNVERIFIED_ACCESS_BLOCKED",
+      "error": "GitHub GraphQL / git ls-remote returned 403; PR/task/results not readable."
+    },
+    {
+      "repository": "Murkin1980/Murat-house",
+      "number": 23,
+      "url": "https://github.com/Murkin1980/Murat-house/pull/23",
+      "state": "UNVERIFIED_ACCESS_BLOCKED",
+      "error": "GitHub GraphQL / git ls-remote returned 403; PR/task/results not readable."
+    }
+  ],
+  "stale_unmerged_id_and_path_conflicts": [
+    {
+      "pr": 98,
+      "branch_claim": "EXP-30 Crisp Diagrams at experiments/exp-30-crisp-diagrams",
+      "current_registry": "EXP-35 Crisp Diagrams at experiments/exp-35-crisp-diagrams",
+      "collision": "EXP-30 is currently Cinematic Scene Continuity."
+    },
+    {
+      "pr": 103,
+      "branch_claim": "EXP-31 HtmlVR at experiments/exp-31-htmlvr-seven-minutes",
+      "current_registry": "EXP-37 HtmlVR at experiments/exp-37-htmlvr-seven-minutes",
+      "collision": "EXP-31 is currently Text-to-CAD."
+    },
+    {
+      "prs": [
+        104,
+        105
+      ],
+      "branch_claim": "EXP-32 OpenMuse at experiments/exp-32-openmuse-component-evaluation",
+      "current_registry": "EXP-38 OpenMuse",
+      "collision": "EXP-32 is currently Refero Styles Rich Message; CP-01 report is in open PR #105 under old path."
+    },
+    {
+      "pr": 107,
+      "branch_claim": "EXP-33 Seedance at experiments/exp-33-seedance-25-prompt-evaluation",
+      "current_registry": "EXP-40 Seedance",
+      "collision": "EXP-33 is currently REA reconnaissance."
+    },
+    {
+      "pr": 118,
+      "branch_claim": "EXP-30 Nodecode at experiments/exp-30-nodecode-lisp-portability",
+      "current_registry": "EXP-43 Nodecode",
+      "collision": "Current registry has separate EXP-30 Cinematic Scene Continuity."
+    },
+    {
+      "pr": 119,
+      "branch_claim": "EXP-30 AI Process Discovery at experiments/EXP-30_AI_PROCESS_DISCOVERY.md",
+      "current_registry": "EXP-44 at experiments/EXP-44_AI_PROCESS_DISCOVERY.md",
+      "collision": "Current registry has separate EXP-30 Cinematic Scene Continuity."
+    },
+    {
+      "prs": [
+        142,
+        143
+      ],
+      "branch_claim": "UNNUMBERED drafts that still call EXP-51 and EXP-52 candidates",
+      "current_registry": "EXP-51 and EXP-52 are already listed PLANNED",
+      "collision": "Task files are absent in current checkout; reconcile registry and draft state before relying on them."
+    },
+    {
+      "pr": 116,
+      "branch_claim": "README says OpenViking is not registered as active",
+      "current_registry": "EXP-42 is listed PLANNED",
+      "collision": "State wording mismatch; no execution evidence."
+    }
+  ],
+  "unmerged_evidence_caveats": [
+    {
+      "pr": 43,
+      "state": "OPEN/DIRTY",
+      "finding": "18 attempted pre-execution records; 15 blocked for real usage; 3 T-008 human review; 0 executed. Do not rerun pilot or call the batch complete."
+    },
+    {
+      "pr": 90,
+      "state": "OPEN/CLEAN",
+      "finding": "NO_SUPPORTED_SECRET_MECHANISM; endpoint config unknown; egress UNVERIFIED."
+    },
+    {
+      "pr": 92,
+      "state": "OPEN/CLEAN",
+      "finding": "CLOUDFLARE_AUTH_MISSING and egress blocked to Cloudflare management/Worker hosts; no relay deployed."
+    },
+    {
+      "pr": 105,
+      "state": "OPEN/CLEAN",
+      "finding": "Read-only OpenMuse CP-01 report only; uses old EXP-32 branch path; no later checkpoint authorized."
+    },
+    {
+      "pr": 140,
+      "state": "OPEN/CLEAN",
+      "finding": "EXP-48 CP-01 PARTIAL; visible field extraction does not close protocol gaps or prove style extraction."
+    },
+    {
+      "pr": 141,
+      "state": "OPEN/DRAFT/CLEAN",
+      "finding": "EXP-49 preparation PARTIAL/NOT RUN; FRESH branch packet is not experiment authorization."
+    },
+    {
+      "pr": 151,
+      "state": "OPEN/DRAFT/CLEAN",
+      "finding": "EXP-56 is described only as candidate/not reserved; no Style DNA ID allocation."
+    }
+  ],
+  "accepted_mpe_reuse_patterns": [
+    {
+      "source": "EXP-S2C-01",
+      "evidence_path": "experiments/exp-s2c-01/RESULTS.md",
+      "status": "PASS / REUSE_COMPONENT",
+      "supported_reuse": "1 initial render plus up to 3 targeted correction cycles; early stop at desktop/mobile >=4.6 or latest average gain <0.10. Candidate C measured about 6 minutes, 2 targeted cycles, desktop 4.75/mobile 4.70.",
+      "not_proven": "Does not establish pixel copying as a goal, universal Style DNA benefit, or production integration."
+    },
+    {
+      "source": "EXP-23",
+      "evidence_path": "experiments/exp-23-papermorph-interactive-artifact/FINDINGS.md",
+      "status": "PASS / REUSE_COMPONENT",
+      "supported_reuse": "Mark-based narration-to-visual sync contract and quiz data model only.",
+      "not_proven": "Papermorph engine adoption or any production integration."
+    },
+    {
+      "source": "EXP-24",
+      "evidence_path": "experiments/exp-24-hyperframes-pr-video/RESULTS.md",
+      "status": "PASS / REUSE_COMPONENT",
+      "supported_reuse": "Source -> stable beats -> marks/cues/timings -> asset slots -> QA -> minimal-diff revisions.",
+      "not_proven": "A mandatory HyperFrames/Remotion renderer or untested provider integrations."
+    },
+    {
+      "source": "MPE UX/UI and furniture proposal skills",
+      "evidence_paths": [
+        "skills/ux-ui/UX_UI_AGENT_SKILL.md",
+        "skills/furniture-commercial-proposal/SKILL.md",
+        "skills/furniture-commercial-proposal/references/DESIGN_LOCK.md"
+      ],
+      "status": "EXISTING PROJECT-LOCAL AUTHORITY",
+      "supported_reuse": "Existing project tokens/components, accessibility checks and locked furniture proposal style.",
+      "not_proven": "A global replacement style authority."
+    }
+  ],
+  "consolidation_by_domain": [
+    {
+      "domain": "web_ui",
+      "default_route": "Existing project-local DESIGN.md/tokens/components + UX/UI skill.",
+      "direct_queue": [
+        "EXP-32 Refero / PR #59",
+        "EXP-55 Juice vs OpenPencil / merged registration PR #144"
+      ],
+      "decision": "Do not start a parallel Style DNA A/B on the same Rich Message or Kupe synthetic UI. Preserve project authority and Juice-first rule."
+    },
+    {
+      "domain": "motion_video",
+      "default_route": "EXP-24 derived-artifact contract; EXP-23 mark-based sync where narration cues are relevant.",
+      "related_unrun_queue": [
+        "EXP-30",
+        "EXP-36",
+        "EXP-37",
+        "EXP-40",
+        "EXP-47",
+        "EXP-52"
+      ],
+      "decision": "Do not treat planned trials as evidence; avoid a second renderer/pipeline."
+    },
+    {
+      "domain": "image_illustration",
+      "default_route": "No completed general image-style component established in this inventory.",
+      "decision": "Only owner-cleared/owned materials after a separate checkpoint; unresolved asset rights or paid API means HOLD."
+    },
+    {
+      "domain": "writing",
+      "default_route": "Project-local brief and authorized original samples; content facts separate from style.",
+      "decision": "Exclude Writing DNA upstream from commercial MPE under CP0 finding: PolyForm Noncommercial; commercial license not verified or acquired."
+    },
+    {
+      "domain": "slides",
+      "default_route": "Owning-project template and structured content facts.",
+      "decision": "No paid image API or uncleared gallery assets; no editability claim without runtime proof."
+    },
+    {
+      "domain": "mixed_cross_media",
+      "default_route": "If authorized later, project-local non-authoritative profile with source hash, field provenance, explicit unknown/null and conflict/exclusion records.",
+      "decision": "No global schema/runtime/plugin registry/database is approved by this audit."
+    }
+  ],
+  "readiness_and_decision": {
+    "style_dna_engine_present_in_mpe": "NO",
+    "style_dna_skill_or_router_present": "NO",
+    "consolidation": "REUSE_COMPONENT only for accepted patterns; no new engine or integration.",
+    "new_experiment_id_allocated": false,
+    "maximum_numeric_registry_id": 55,
+    "exp56_status": "candidate in PR #151 only; not reserved or allocated",
+    "cp1_started": false,
+    "cp1_authorized": false,
+    "vru": "NOT_MEASURED / no VRU claim",
+    "blocking_conditions": [
+      "Resolve direct overlap/owner checkpoint for EXP-32 and EXP-55.",
+      "Reconcile stale registration PR IDs/paths and EXP-51/52 registry-vs-draft mismatch.",
+      "Obtain access or owner-provided evidence for private/external sources.",
+      "Reconfirm rights, data/privacy and $0 entitlement before any upstream/runtime use.",
+      "Obtain separate CP1 authorization and repeat FIFO/registry/PR review at that time."
+    ],
+    "next_action": "Stop after CP0.1; present this map to the owner. Do not start CP1 or allocate EXP-56."
+  }
+}
