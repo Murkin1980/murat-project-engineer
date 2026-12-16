@@ -43,4 +43,6 @@ The worktree checkout's three fixture hash assertions are affected by Windows CR
 
 ## CP5.7 — Final handoff
 
-Pending at first checkpoint commit.
+`PASS`: local result bundle is prepared at `C:\Projects\blender-director-local-results-20261216.zip`. It contains the CP5.0–CP5.6 evidence directory, render manifests, scene files, all Smoke/Preview RGB and depth frames, MP4, logs, diagnostics, and this report. No Production, Wan/VACE, Kaggle, deployment, or merge was performed.
+
+Final state: `PASS / PARTIAL`. Smoke, recovery, Preview and MP4 gates passed on Blender 4.5.17 LTS + FFmpeg 9.1. Blender 5.3.1 compatibility is `PARTIAL` and intentionally not adapted beyond the narrow diagnostics/compositor fallback; the LTS toolchain was used for the successful validation.
