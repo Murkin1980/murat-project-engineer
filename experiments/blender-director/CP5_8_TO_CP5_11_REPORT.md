@@ -10,7 +10,7 @@ Base: `5724f1732fa7d76ac748b38bf82cbdc28c38035e`
 
 Validated render configuration remains Blender `4.5.17 LTS` with FFmpeg `9.1 essentials`/`libx264`. Blender `5.3.1` remains recorded as incompatible with the current compositor API (`Scene.node_tree` and `CompositorNodeOutputFile.base_path/file_slots` are unavailable); it is not treated as a successful configuration.
 
-Existing manifest resume logic is retained as the source of truth. CP5.8 recovery evidence will include missing-frame and tampered-frame reruns, with completed hash-valid frames required to be reused.
+Existing manifest resume logic is retained as the source of truth. Recovery proof on the rig demo corrupted RGB frame 1 and moved RGB frame 40 to a backup; rerun rendered exactly frames `1,40` and emitted no render lines for valid frames `80,120,160`. A valid control-only rerun rendered zero frames.
 
 ## CP5.9 — Motion library
 
@@ -22,8 +22,20 @@ Existing manifest resume logic is retained as the source of truth. CP5.8 recover
 
 ## CP5.11 — Character rig and control maps
 
-`IN_PROGRESS`: synthetic armature/BPY demo, neutral pose exports, projection maps and RGB/Depth/Normal output are implemented; Blender control/full validation is pending.
+`PASS`: synthetic armature/BPY demo rendered control frames and a full 160-frame sequence at 832×480/16 FPS. All 160 frames have RGB, Depth, Normal, Pose and camera-projection records. Rig manifest reached `COMPLETE`; demo MP4 assembly passed with H.264 160 frames/10 seconds. Full render elapsed 283.55 seconds, below the 30-minute bound.
 
 ## Boundaries
 
 Synthetic generic character only. No third-party assets, model downloads, Production, Wan/VACE, Kaggle, paid API, deployment, or merge. Pose exports are a local neutral format and are not claimed compatible with Wan/VACE.
+
+## Final handoff contents
+
+- `skills/blender-director/examples/MOTION_LIBRARY.json`
+- `skills/blender-director/examples/CAMERA_LIBRARY.json`
+- `CHARACTER_RIG_SPEC.md` and `CONTROL_MAPS_SPEC.md`
+- `skills/blender-director/schemas/{motion_library,camera_library,rig_demo}.schema.json`
+- `skills/blender-director/scripts/{motion_library,camera_library,build_rig_demo,assemble_rig_video}.py`
+- `skills/blender-director/tests/test_motion_camera_rig.py` plus the existing contract/resume tests
+- `rig_demo.blend`, `rig_manifest.json`, `benchmark.json`, RGB/Depth/Normal/Pose/Projection sequences, logs and `rig_demo.mp4`
+
+The final ZIP and SHA-256 are recorded after packaging. The package contains no Production evidence and no external model or animation asset.

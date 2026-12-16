@@ -193,6 +193,8 @@ def setup_scene(job: dict[str, Any]) -> tuple[Any, Any, dict[str, Any], dict[str
 
 
 def setup_compositor(scene: Any, root: Path) -> tuple[Any, Any]:
+    bpy.context.view_layer.use_pass_z = True
+    bpy.context.view_layer.use_pass_normal = True
     scene.use_nodes = True
     tree = scene.node_tree
     for node in list(tree.nodes):
@@ -208,8 +210,12 @@ def setup_compositor(scene: Any, root: Path) -> tuple[Any, Any]:
     normal.format.file_format = "OPEN_EXR"
     normal.format.color_depth = "32"
     normal.format.color_mode = "RGB"
-    tree.links.new(layers.outputs.get("Depth") or layers.outputs.get("Z"), depth.inputs[0])
-    tree.links.new(layers.outputs["Normal"], normal.inputs[0])
+    depth_socket = layers.outputs.get("Depth") or layers.outputs.get("Z")
+    normal_socket = layers.outputs.get("Normal")
+    if depth_socket is None or normal_socket is None:
+        raise RuntimeError("Blender compositor did not expose required Z/Normal sockets")
+    tree.links.new(depth_socket, depth.inputs[0])
+    tree.links.new(normal_socket, normal.inputs[0])
     return depth, normal
 
 
@@ -245,6 +251,8 @@ def camera_for_frame(camera: Any, frame: int, frame_end: int) -> str:
 
 
 def run(job_path: Path, run_root: Path, *, fresh: bool = False, control_only: bool = False) -> int:
+    job_path = job_path.resolve()
+    run_root = run_root.resolve()
     job = json.loads(job_path.read_text(encoding="utf-8"))
     manifest_path = run_root / "rig_manifest.json"
     if fresh and manifest_path.exists():
@@ -260,7 +268,11 @@ def run(job_path: Path, run_root: Path, *, fresh: bool = False, control_only: bo
     sequence = [{"name": name, "duration": 0.7, "amplitude": 0.9} for name in MOTION_NAMES]
     motion_frames = sequence_frames(sequence, job["fps"])
     if len(motion_frames) < job["frame_end"]:
-        motion_frames.extend([motion_frames[-1]] * (job["frame_end"] - len(motion_frames)))
+        last = dict(motion_frames[-1])
+        for frame in range(len(motion_frames) + 1, job["frame_end"] + 1):
+            repeated = dict(last)
+            repeated["frame"] = frame
+            motion_frames.append(repeated)
     motion_frames = motion_frames[:job["frame_end"]]
     write_json(run_root / "armature.json", {"schema_version": "1.0", "skeleton_id": "simple_humanoid_v1", "bones": [{"name": name, "parent": definitions[name][2], "head": definitions[name][0], "tail": definitions[name][1]} for name in BONES]})
     write_json(run_root / "control_maps.json", {"schema_version": "1.0", "format": "neutral-pose-map-v1", "fk": list(BONES), "ik": {"left_hand": "hand.L", "right_hand": "hand.R", "left_foot": "foot.L", "right_foot": "foot.R"}, "camera_projection": "normalized-xy-depth", "wan_vace_compatibility": "NOT_CLAIMED"})
@@ -274,7 +286,8 @@ def run(job_path: Path, run_root: Path, *, fresh: bool = False, control_only: bo
         depth = run_root / "frames" / "depth" / f"frame_{frame:06d}.exr"
         normal = run_root / "frames" / "normal" / f"frame_{frame:06d}.exr"
         record = manifest["frames"].get(str(frame), {})
-        if record.get("state") == "COMPLETE" and all(path.exists() for path in (rgb, depth, normal)) and all(record.get(key, {}).get("sha256") == sha256(path) for key, path in (("rgb", rgb), ("depth", depth), ("normal", normal))):
+        records = record.get("outputs", {})
+        if record.get("state") == "COMPLETE" and all(path.exists() for path in (rgb, depth, normal)) and all(records.get(key, {}).get("sha256") == sha256(path) for key, path in (("rgb", rgb), ("depth", depth), ("normal", normal))):
             continue
         manifest["frames"][str(frame)] = {"state": "RENDERING", "motion": item["motion"], "camera": camera_for_frame(camera, frame, job["frame_end"])}
         write_json(manifest_path, manifest)
@@ -291,6 +304,12 @@ def run(job_path: Path, run_root: Path, *, fresh: bool = False, control_only: bo
         started = time.perf_counter()
         bpy.ops.render.render(write_still=True)
         elapsed = time.perf_counter() - started
+        for pass_name, expected in (("depth", depth), ("normal", normal)):
+            candidates = sorted((run_root / "frames" / pass_name).glob(f"frame_{frame:06d}*.exr"), key=lambda path: path.stat().st_mtime)
+            if not candidates:
+                raise RuntimeError(f"missing {pass_name} EXR for frame {frame}")
+            if candidates[-1] != expected:
+                candidates[-1].replace(expected)
         pose_path, projection_path = pose_export(armature, camera, scene, run_root, frame, item["motion"], item["phase"])
         outputs = {"rgb": file_record(run_root, rgb), "depth": file_record(run_root, depth), "normal": file_record(run_root, normal), "pose": file_record(run_root, pose_path), "projection": file_record(run_root, projection_path)}
         manifest["frames"][str(frame)] = {"state": "COMPLETE", "motion": item["motion"], "camera": preset, "render_seconds": round(elapsed, 6), "outputs": outputs}
