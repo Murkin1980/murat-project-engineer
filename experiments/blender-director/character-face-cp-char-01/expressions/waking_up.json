@@ -1,0 +1,21 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: waking_up",
+    "face_units": {
+        "browInnerUp": 0.35,
+        "eyeBlinkLeft": 0.15,
+        "eyeBlinkRight": 0.15,
+        "eyeWideLeft": 0.25,
+        "eyeWideRight": 0.25,
+        "jawOpen": 0.2
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "waking_up",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

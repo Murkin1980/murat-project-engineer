@@ -1,0 +1,21 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: disgust",
+    "face_units": {
+        "cheekSquintLeft": 0.3,
+        "cheekSquintRight": 0.3,
+        "mouthFrownLeft": 0.4,
+        "mouthFrownRight": 0.4,
+        "noseSneerLeft": 0.6,
+        "noseSneerRight": 0.6
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "disgust",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

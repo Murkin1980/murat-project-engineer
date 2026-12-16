@@ -1,0 +1,14 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: neutral",
+    "face_units": {},
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "neutral",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

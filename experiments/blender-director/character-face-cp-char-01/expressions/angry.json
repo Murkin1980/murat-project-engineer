@@ -1,0 +1,21 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: angry",
+    "face_units": {
+        "browDownLeft": 0.7,
+        "browDownRight": 0.7,
+        "eyeSquintLeft": 0.3,
+        "eyeSquintRight": 0.3,
+        "mouthFrownLeft": 0.4,
+        "mouthFrownRight": 0.4
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "angry",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

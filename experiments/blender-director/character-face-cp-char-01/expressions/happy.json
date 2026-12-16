@@ -1,0 +1,19 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: happy",
+    "face_units": {
+        "cheekSquintLeft": 0.25,
+        "cheekSquintRight": 0.25,
+        "mouthSmileLeft": 0.8,
+        "mouthSmileRight": 0.8
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "happy",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

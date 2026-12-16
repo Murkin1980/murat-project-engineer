@@ -1,0 +1,21 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: fear",
+    "face_units": {
+        "browInnerUp": 0.8,
+        "eyeWideLeft": 0.8,
+        "eyeWideRight": 0.8,
+        "jawOpen": 0.2,
+        "mouthStretchLeft": 0.3,
+        "mouthStretchRight": 0.3
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "fear",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

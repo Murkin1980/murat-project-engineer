@@ -1,0 +1,22 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: anxious",
+    "face_units": {
+        "browDownLeft": 0.3,
+        "browDownRight": 0.3,
+        "browInnerUp": 0.4,
+        "eyeWideLeft": 0.3,
+        "eyeWideRight": 0.3,
+        "mouthPressLeft": 0.3,
+        "mouthPressRight": 0.3
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "anxious",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

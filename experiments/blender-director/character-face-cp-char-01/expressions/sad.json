@@ -1,0 +1,20 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: sad",
+    "face_units": {
+        "browInnerUp": 0.5,
+        "mouthFrownLeft": 0.6,
+        "mouthFrownRight": 0.6,
+        "mouthLowerDownLeft": 0.2,
+        "mouthLowerDownRight": 0.2
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "sad",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "author": "Local Codex",
+    "copyright": "",
+    "description": "Reusable MPFB FaceUnits preset: tired",
+    "face_units": {
+        "eyeSquintLeft": 0.4,
+        "eyeSquintRight": 0.4,
+        "mouthFrownLeft": 0.2,
+        "mouthFrownRight": 0.2
+    },
+    "format_version": 1,
+    "homepage": "",
+    "license": "CC0 inputs; project preset",
+    "name": "tired",
+    "tags": [
+        "CP-CHAR-01.5",
+        "candidate"
+    ]
+}
