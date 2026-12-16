@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "library_id": "synthetic-camera-presets-v1",
+  "presets": [
+    {"name":"establishing_shot","focal_length":28,"height":5.5,"distance":11,"trajectory":"static"},
+    {"name":"wide_shot","focal_length":35,"height":3.8,"distance":8,"trajectory":"static"},
+    {"name":"medium_shot","focal_length":50,"height":2.8,"distance":5.2,"trajectory":"static"},
+    {"name":"close_up","focal_length":75,"height":2.65,"distance":3,"trajectory":"static"},
+    {"name":"extreme_close_up","focal_length":100,"height":2.75,"distance":1.8,"trajectory":"static"},
+    {"name":"over_the_shoulder","focal_length":55,"height":2.8,"distance":4,"trajectory":"static"},
+    {"name":"shot_reverse_shot","focal_length":60,"height":2.7,"distance":4.5,"trajectory":"reverse"},
+    {"name":"tracking","focal_length":45,"height":2.9,"distance":6,"trajectory":"tracking"},
+    {"name":"dolly_in","focal_length":50,"height":2.8,"distance":7,"trajectory":"dolly_in"},
+    {"name":"dolly_out","focal_length":50,"height":2.8,"distance":3,"trajectory":"dolly_out"},
+    {"name":"orbit","focal_length":50,"height":3.1,"distance":6,"trajectory":"orbit"},
+    {"name":"pan","focal_length":45,"height":3,"distance":6,"trajectory":"pan"},
+    {"name":"tilt","focal_length":45,"height":3,"distance":6,"trajectory":"tilt"},
+    {"name":"static","focal_length":50,"height":3,"distance":6,"trajectory":"static"}
+  ]
+}

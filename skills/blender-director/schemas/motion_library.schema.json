@@ -1,0 +1,10 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:mpe:blender-director:motion-library:1",
+  "type":"object","additionalProperties":false,
+  "required":["schema_version","library_id","skeleton_id","motions"],
+  "properties":{
+    "schema_version":{"const":"1.0"},"library_id":{"type":"string"},"skeleton_id":{"type":"string"},
+    "motions":{"type":"array","minItems":13,"uniqueItems":true,"items":{"type":"object","additionalProperties":false,"required":["name","speed","duration","direction","amplitude","transition"],"properties":{"name":{"enum":["idle","walk","run","turn_left","turn_right","sit_down","stand_up","look_at","talk_gesture","reach","point","head_nod","head_shake"]},"speed":{"type":"number","exclusiveMinimum":0},"duration":{"type":"number","exclusiveMinimum":0},"direction":{"type":"number"},"amplitude":{"type":"number","minimum":0},"transition":{"type":"number","minimum":0}}}}
+  }
+}

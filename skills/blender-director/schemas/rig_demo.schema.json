@@ -1,0 +1,7 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:mpe:blender-director:rig-demo:1",
+  "type":"object","additionalProperties":false,
+  "required":["schema_version","job_id","duration_seconds","fps","width","height","frame_start","frame_end","passes","output_root","control_frames","motions","cameras","pose_format","production","wan_vace_compatibility"],
+  "properties":{"schema_version":{"const":"1.0"},"job_id":{"type":"string"},"duration_seconds":{"type":"integer","minimum":1,"maximum":10},"fps":{"const":16},"width":{"const":832},"height":{"const":480},"frame_start":{"const":1},"frame_end":{"type":"integer","minimum":2},"passes":{"type":"array","contains":{"const":"RGB"},"minItems":3},"output_root":{"type":"string","pattern":"^[A-Za-z0-9_.-]+$"},"control_frames":{"type":"array","minItems":2,"uniqueItems":true,"items":{"type":"integer"}},"motions":{"type":"string"},"cameras":{"type":"string"},"pose_format":{"const":"neutral-pose-map-v1"},"production":{"const":false},"wan_vace_compatibility":{"const":"NOT_CLAIMED"}}
+}

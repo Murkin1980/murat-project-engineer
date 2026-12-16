@@ -1,0 +1,6 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:mpe:blender-director:camera-library:1",
+  "type":"object","additionalProperties":false,"required":["schema_version","library_id","presets"],
+  "properties":{"schema_version":{"const":"1.0"},"library_id":{"type":"string"},"presets":{"type":"array","minItems":14,"uniqueItems":true,"items":{"type":"object","additionalProperties":false,"required":["name","focal_length","height","distance","trajectory"],"properties":{"name":{"enum":["establishing_shot","wide_shot","medium_shot","close_up","extreme_close_up","over_the_shoulder","shot_reverse_shot","tracking","dolly_in","dolly_out","orbit","pan","tilt","static"]},"focal_length":{"type":"number","minimum":18,"maximum":200},"height":{"type":"number","exclusiveMinimum":0},"distance":{"type":"number","exclusiveMinimum":0},"trajectory":{"type":"string"}}}}}
+}

@@ -14,15 +14,15 @@ Existing manifest resume logic is retained as the source of truth. CP5.8 recover
 
 ## CP5.9 — Motion library
 
-`IN_PROGRESS`.
+`PASS — host contract`: `MOTION_LIBRARY.json` defines all 13 requested motions. `motion_library.py` provides deterministic parameterized poses and sequence sampling. Four new tests cover names, parameters, frame order and fail-closed validation. Blender control-frame execution remains the runtime gate.
 
 ## CP5.10 — Camera library
 
-`IN_PROGRESS`.
+`PASS — host contract`: `CAMERA_LIBRARY.json` defines all 14 requested presets. `camera_library.py` provides focal length, height, target, trajectory, easing and clearance sampling. Runtime camera collision evidence is pending the demo control run.
 
 ## CP5.11 — Character rig and control maps
 
-`IN_PROGRESS`.
+`IN_PROGRESS`: synthetic armature/BPY demo, neutral pose exports, projection maps and RGB/Depth/Normal output are implemented; Blender control/full validation is pending.
 
 ## Boundaries
 

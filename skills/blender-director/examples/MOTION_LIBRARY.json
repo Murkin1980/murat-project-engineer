@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "library_id": "synthetic-character-motion-v1",
+  "skeleton_id": "simple_humanoid_v1",
+  "motions": [
+    {"name":"idle","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"walk","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"run","speed":1.3,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"turn_left","speed":1.0,"duration":0.75,"direction":-90,"amplitude":1.0,"transition":0.12},
+    {"name":"turn_right","speed":1.0,"duration":0.75,"direction":90,"amplitude":1.0,"transition":0.12},
+    {"name":"sit_down","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"stand_up","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"look_at","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"talk_gesture","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"reach","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"point","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"head_nod","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12},
+    {"name":"head_shake","speed":1.0,"duration":0.75,"direction":0,"amplitude":1.0,"transition":0.12}
+  ]
+}

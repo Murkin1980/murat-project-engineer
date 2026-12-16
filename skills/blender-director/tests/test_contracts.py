@@ -21,7 +21,8 @@ class ContractFixtureTests(unittest.TestCase):
     def test_all_json_schema_files_parse_as_json(self):
         schemas = list((ROOT / "schemas").glob("*.schema.json"))
         self.assertEqual({p.name for p in schemas}, {
-            "job.schema.json", "run_manifest.schema.json", "handoff.schema.json"
+            "job.schema.json", "run_manifest.schema.json", "handoff.schema.json",
+            "motion_library.schema.json", "camera_library.schema.json", "rig_demo.schema.json",
         })
         for path in schemas:
             with self.subTest(schema=path.name):
