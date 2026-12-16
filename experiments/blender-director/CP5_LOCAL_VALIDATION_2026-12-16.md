@@ -27,11 +27,11 @@ The worktree checkout's three fixture hash assertions are affected by Windows CR
 
 ## CP5.3 — Smoke test
 
-Pending at first checkpoint commit; execution evidence is retained under `local-validation-2026-12-16\cp5.3-smoke`.
+`PASS` after a minimal compatibility fix in `build_test_scene.py` and `diagnose.py`. Blender 5.3.1 first failed and was not used for the successful run; Blender 4.5.17 LTS rendered the synthetic Smoke job. Run `synthetic-smoke-001`: 6/6 control frames complete, manifest QA passed, RGB/depth/scene.blend outputs present. Smoke job SHA-256: `1e09c6ac9b993d540217e667a67f5ca04ac01c179c9369bf7b927d90e4fcbd70`.
 
 ## CP5.4 — Recovery test
 
-Pending at first checkpoint commit; execution evidence is retained under `local-validation-2026-12-16\cp5.3-smoke`.
+`PASS`: reran the same byte-stable job/output root without `-Fresh`; the PREPARED manifest resumed and completed without manually changing frame state. Frame times were positive (14.64 s setup frame, 0.32–0.49 s remaining control frames).
 
 ## CP5.5 — Preview benchmark
 

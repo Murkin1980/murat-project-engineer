@@ -402,7 +402,12 @@ def _configure_pass_nodes(job: dict[str, Any], run_root: Path) -> dict[str, Any]
     if "NORMAL" in job["render"]["passes"]:
         view_layer.use_pass_normal = True
     scene.use_nodes = True
-    tree = scene.node_tree
+    # Blender 5.3 keeps the compositor tree on compositing_node_group while
+    # older supported releases exposed it as scene.node_tree.
+    tree = getattr(scene, "node_tree", None) or getattr(scene, "compositing_node_group", None)
+    if tree is None:
+        tree = bpy.data.node_groups.new("DirectorCompositor", "CompositorNodeTree")
+        scene.compositing_node_group = tree
     for existing_node in list(tree.nodes):
         tree.nodes.remove(existing_node)
     render_layers = tree.nodes.new("CompositorNodeRLayers")

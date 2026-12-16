@@ -25,7 +25,11 @@ def _run(argv: list[str], timeout: int = 15) -> subprocess.CompletedProcess[str]
 def _version(binary: str | None, label: str) -> dict[str, Any]:
     if not binary:
         return {"available": False, "version": None, "error": f"{label} not found on PATH or at the supplied path"}
-    result = _run([binary, "--version"], timeout=20)
+    # Some recent Windows FFmpeg builds print the version correctly for the
+    # GNU-style long option but return a non-zero compatibility code. The
+    # short option is equivalent and returns a normal success code.
+    version_flag = "-version" if label == "ffmpeg" else "--version"
+    result = _run([binary, version_flag], timeout=20)
     if result is None:
         return {"available": False, "version": None, "error": f"could not start {label} or its version check timed out"}
     text = (result.stdout or result.stderr).strip()
