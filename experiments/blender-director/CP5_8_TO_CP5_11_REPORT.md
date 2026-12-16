@@ -38,4 +38,4 @@ Synthetic generic character only. No third-party assets, model downloads, Produc
 - `skills/blender-director/tests/test_motion_camera_rig.py` plus the existing contract/resume tests
 - `rig_demo.blend`, `rig_manifest.json`, `benchmark.json`, RGB/Depth/Normal/Pose/Projection sequences, logs and `rig_demo.mp4`
 
-The final ZIP and SHA-256 are recorded after packaging. The package contains no Production evidence and no external model or animation asset.
+The final ZIP is `C:\Projects\blender-director-cp5.8-cp5.11-results-20261216.zip`; its adjacent `.sha256` file is the checksum record. The package contains no Production evidence and no external model or animation asset.
