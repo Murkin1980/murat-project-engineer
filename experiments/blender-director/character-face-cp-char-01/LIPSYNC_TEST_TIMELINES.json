@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "status": "NOT_RUN",
+  "tool": "Rhubarb Lip Sync (not installed in audited runtime)",
+  "viseme_source": "MPFB2 Visemes 01/02",
+  "wan_vace_compatibility": "not_claimed",
+  "tests": [
+    {
+      "id": "ru_what_is_happening",
+      "language": "ru",
+      "text": "Что происходит? Где я?",
+      "audio": null,
+      "cues": [],
+      "status": "not_run",
+      "reason": "No local or provided audio fixture"
+    },
+    {
+      "id": "kk_what_is_happening",
+      "language": "kk",
+      "text": "Не болып жатыр? Мен қайдамын?",
+      "audio": null,
+      "cues": [],
+      "status": "not_run",
+      "reason": "No local or provided audio fixture"
+    }
+  ]
+}
