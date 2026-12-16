@@ -14,13 +14,15 @@ The BPY implementation is written against the contemporary Blender 4.x/5.x API s
 
 ## 2. Read and verify the package
 
-- Extract `BLENDER_DIRECTOR_CODEX_HANDOFF.zip` to a user-controlled local directory.
-- Verify the archive SHA-256 against the companion `.sha256` file, then verify extracted files against `SHA256SUMS.txt`:
+- Extract `BLENDER_DIRECTOR_CODEX_HANDOFF.zip` beside the archive in a user-controlled directory. The archive contains one top-level folder named `BLENDER_DIRECTOR_CODEX_HANDOFF`.
+- From the directory containing the ZIP, verify the archive SHA-256 and then the extracted file list:
 
   ```powershell
-  $ExpectedZipHash = (Get-Content .\BLENDER_DIRECTOR_CODEX_HANDOFF.zip.sha256 -Raw).Trim().Split(' ')[0].ToLowerInvariant()
-  $ActualZipHash = (Get-FileHash .\BLENDER_DIRECTOR_CODEX_HANDOFF.zip -Algorithm SHA256).Hash.ToLowerInvariant()
+  $ZipPath = (Resolve-Path .\BLENDER_DIRECTOR_CODEX_HANDOFF.zip).Path
+  $ExpectedZipHash = (Get-Content ($ZipPath + '.sha256') -Raw).Trim().Split(' ')[0].ToLowerInvariant()
+  $ActualZipHash = (Get-FileHash -LiteralPath $ZipPath -Algorithm SHA256).Hash.ToLowerInvariant()
   if ($ActualZipHash -ne $ExpectedZipHash) { throw 'ZIP SHA-256 mismatch.' }
+  Set-Location (Join-Path (Split-Path -Parent $ZipPath) 'BLENDER_DIRECTOR_CODEX_HANDOFF')
   Get-Content .\SHA256SUMS.txt | ForEach-Object {
       $Parts = $_ -split '\s{2}', 2
       if ($Parts.Count -ne 2) { throw 'Malformed SHA256SUMS.txt entry.' }
@@ -28,6 +30,7 @@ The BPY implementation is written against the contemporary Blender 4.x/5.x API s
       if ($Actual -ne $Parts[0]) { throw ("SHA-256 mismatch: {0}" -f $Parts[1]) }
   }
   ```
+
 - Read `SKILL.md`, `docs/CP5_LIMITATIONS.md`, and `docs/SOURCE_REGISTER.md` before execution.
 - Keep the package in the extracted folder; there is no `pip install`, skill activation, MCP setup, or repository config edit.
 
