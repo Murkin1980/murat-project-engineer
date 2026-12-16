@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "handoff_id": "synthetic-smoke-001-proposed",
+  "status": "PROPOSED_NOT_VALIDATED",
+  "source": {
+    "project_id": "BLENDER-DIRECTOR-SYNTHETIC",
+    "scene_id": "SYNTHETIC-SMOKE-001",
+    "source_contract_ref": "examples/smoke_job.json",
+    "source_contract_sha256": "c9e4dd4801ddf54316c0005e990e75e9244ece37bc28136935ab3e835b660a23"
+  },
+  "media": {
+    "width": 640,
+    "height": 360,
+    "fps": 16,
+    "frame_start": 1,
+    "frame_end": 160,
+    "frame_count": 6,
+    "rgb_encoding": "PNG_SRGB_8BIT",
+    "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR",
+    "depth_units": "BLENDER_SCENE_UNITS",
+    "camera_clip_start": 0.1,
+    "camera_clip_end": 100.0,
+    "normal_encoding": "NOT_INCLUDED",
+    "normal_coordinate_space": "NOT_APPLICABLE"
+  },
+  "passes": ["RGB", "DEPTH"],
+  "files": [],
+  "validation": {
+    "frame_alignment": "NOT_RUN",
+    "dimensions": "NOT_RUN",
+    "depth_values": "NOT_RUN",
+    "downstream_acceptance": "NOT_RUN",
+    "notes": ["Contract fixture only; no render outputs or downstream acceptance are claimed."]
+  }
+}

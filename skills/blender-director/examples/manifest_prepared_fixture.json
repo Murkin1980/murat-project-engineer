@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "run_id": "fixture-not-a-render",
+  "job_id": "synthetic-smoke-001",
+  "profile": "SMOKE",
+  "state": "PREPARED",
+  "created_utc": "2026-12-16T00:00:00Z",
+  "updated_utc": "2026-12-16T00:00:00Z",
+  "toolchain": {
+    "blender_version": null,
+    "ffmpeg_version": null,
+    "host_python_version": null
+  },
+  "host": {
+    "os": "UNMEASURED_FIXTURE",
+    "cpu_logical_count": null,
+    "ram_total_mb": null,
+    "gpu_name": null,
+    "gpu_vram_mb": null,
+    "gpu_detection": "UNAVAILABLE"
+  },
+  "render": {
+    "width": 640,
+    "height": 360,
+    "fps": 16,
+    "frame_start": 1,
+    "frame_end": 160,
+    "passes": [
+      "RGB",
+      "DEPTH"
+    ]
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "state": "PENDING",
+      "camera_id": "wide",
+      "outputs": {},
+      "beat_ids": [
+        "SYN-B01"
+      ]
+    },
+    {
+      "frame": 53,
+      "state": "PENDING",
+      "camera_id": "wide",
+      "outputs": {},
+      "beat_ids": [
+        "SYN-B01"
+      ]
+    },
+    {
+      "frame": 54,
+      "state": "PENDING",
+      "camera_id": "two-shot",
+      "outputs": {},
+      "beat_ids": [
+        "SYN-B02"
+      ]
+    },
+    {
+      "frame": 106,
+      "state": "PENDING",
+      "camera_id": "two-shot",
+      "outputs": {},
+      "beat_ids": [
+        "SYN-B02"
+      ]
+    },
+    {
+      "frame": 107,
+      "state": "PENDING",
+      "camera_id": "close-up",
+      "outputs": {},
+      "beat_ids": [
+        "SYN-B03"
+      ]
+    },
+    {
+      "frame": 160,
+      "state": "PENDING",
+      "camera_id": "close-up",
+      "outputs": {},
+      "beat_ids": [
+        "SYN-B03"
+      ]
+    }
+  ],
+  "errors": [],
+  "job_sha256": "c9e4dd4801ddf54316c0005e990e75e9244ece37bc28136935ab3e835b660a23"
+}

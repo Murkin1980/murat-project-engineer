@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mpe:blender-director:handoff:1",
+  "title": "Blender Director neutral frame handoff",
+  "description": "A file contract for an explicitly authorized downstream consumer. It does not assert Wan/VACE/Kaggle compatibility.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "status",
+    "source",
+    "media",
+    "passes",
+    "files",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "handoff_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "status": {
+      "enum": [
+        "PROPOSED_NOT_VALIDATED",
+        "LOCAL_VALIDATED",
+        "REJECTED"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "scene_id",
+        "source_contract_ref",
+        "source_contract_sha256"
+      ],
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "scene_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "source_contract_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "source_contract_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "beat_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "fps",
+        "frame_start",
+        "frame_end",
+        "frame_count",
+        "rgb_encoding",
+        "depth_encoding",
+        "depth_units"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fps": {
+          "type": "integer",
+          "enum": [
+            16,
+            24
+          ]
+        },
+        "frame_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "frame_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "frame_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rgb_encoding": {
+          "const": "PNG_SRGB_8BIT"
+        },
+        "depth_encoding": {
+          "const": "OPEN_EXR_FLOAT32_LINEAR"
+        },
+        "depth_units": {
+          "const": "BLENDER_SCENE_UNITS"
+        },
+        "camera_clip_start": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "camera_clip_end": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "normal_encoding": {
+          "enum": [
+            "OPEN_EXR_FLOAT32_UNVERIFIED",
+            "NOT_INCLUDED"
+          ]
+        },
+        "normal_coordinate_space": {
+          "enum": [
+            "UNVERIFIED",
+            "WORLD",
+            "CAMERA",
+            "NOT_APPLICABLE"
+          ]
+        }
+      }
+    },
+    "passes": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "enum": [
+          "RGB",
+          "DEPTH",
+          "NORMAL"
+        ]
+      },
+      "uniqueItems": true,
+      "allOf": [
+        {
+          "contains": {
+            "const": "RGB"
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "const": "DEPTH"
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    },
+    "files": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "frame",
+          "camera_id",
+          "pass",
+          "relative_path",
+          "size_bytes",
+          "sha256"
+        ],
+        "properties": {
+          "frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "camera_id": {
+            "enum": [
+              "wide",
+              "two-shot",
+              "close-up"
+            ]
+          },
+          "pass": {
+            "enum": [
+              "RGB",
+              "DEPTH",
+              "NORMAL"
+            ]
+          },
+          "relative_path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame_alignment",
+        "dimensions",
+        "depth_values",
+        "downstream_acceptance",
+        "notes"
+      ],
+      "properties": {
+        "frame_alignment": {
+          "enum": [
+            "NOT_RUN",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "dimensions": {
+          "enum": [
+            "NOT_RUN",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "depth_values": {
+          "enum": [
+            "NOT_RUN",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "downstream_acceptance": {
+          "enum": [
+            "NOT_RUN",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 2000
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "LOCAL_VALIDATED"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "files": {
+            "minItems": 1,
+            "type": "array"
+          },
+          "validation": {
+            "properties": {
+              "frame_alignment": {
+                "const": "PASS"
+              },
+              "dimensions": {
+                "const": "PASS"
+              },
+              "depth_values": {
+                "const": "PASS"
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    }
+  ]
+}

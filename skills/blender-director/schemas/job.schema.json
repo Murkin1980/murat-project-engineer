@@ -1,0 +1,669 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mpe:blender-director:job:1",
+  "title": "Blender Director local render job",
+  "description": "Local, file-based scene/render contract. Structural validity does not prove Blender or downstream compatibility.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "job_id",
+    "profile",
+    "scene",
+    "timeline",
+    "render",
+    "output",
+    "resume",
+    "production_gate"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "job_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "profile": {
+      "enum": [
+        "SMOKE",
+        "PREVIEW",
+        "PRODUCTION"
+      ]
+    },
+    "scene": {
+      "$ref": "#/$defs/scene"
+    },
+    "timeline": {
+      "$ref": "#/$defs/timeline"
+    },
+    "render": {
+      "$ref": "#/$defs/render"
+    },
+    "output": {
+      "$ref": "#/$defs/output"
+    },
+    "resume": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "verify_sha256"
+      ],
+      "properties": {
+        "enabled": {
+          "const": true
+        },
+        "verify_sha256": {
+          "const": true
+        }
+      }
+    },
+    "production_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "approval_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "benchmark_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "benchmark_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "description": "References only; do not embed private canon or source text.",
+      "items": {
+        "$ref": "#/$defs/source_ref"
+      },
+      "default": []
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "profile": {
+            "const": "SMOKE"
+          }
+        },
+        "required": [
+          "profile"
+        ]
+      },
+      "then": {
+        "properties": {
+          "timeline": {
+            "properties": {
+              "fps": {
+                "const": 16
+              },
+              "frame_selection": {
+                "properties": {
+                  "mode": {
+                    "const": "CONTROL_FRAMES"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "render": {
+            "properties": {
+              "width": {
+                "const": 640
+              },
+              "height": {
+                "const": 360
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "profile": {
+            "const": "PREVIEW"
+          }
+        },
+        "required": [
+          "profile"
+        ]
+      },
+      "then": {
+        "properties": {
+          "timeline": {
+            "properties": {
+              "fps": {
+                "const": 16
+              },
+              "frame_selection": {
+                "properties": {
+                  "mode": {
+                    "const": "ALL"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "render": {
+            "properties": {
+              "width": {
+                "const": 832
+              },
+              "height": {
+                "const": 480
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "profile": {
+            "const": "PRODUCTION"
+          }
+        },
+        "required": [
+          "profile"
+        ]
+      },
+      "then": {
+        "properties": {
+          "timeline": {
+            "properties": {
+              "fps": {
+                "const": 24
+              },
+              "frame_selection": {
+                "properties": {
+                  "mode": {
+                    "const": "ALL"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "render": {
+            "properties": {
+              "width": {
+                "const": 1920
+              },
+              "height": {
+                "const": 1080
+              }
+            },
+            "type": "object"
+          },
+          "production_gate": {
+            "properties": {
+              "enabled": {
+                "const": true
+              },
+              "approval_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "benchmark_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "benchmark_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "enabled",
+              "approval_id",
+              "benchmark_ref",
+              "benchmark_sha256"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "production_gate": {
+            "properties": {
+              "enabled": {
+                "const": false
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "scene_id",
+        "authorization_ref"
+      ],
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "scene_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "authorization_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "action_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "beat_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "character_id",
+        "kind",
+        "label",
+        "color_hex",
+        "origin"
+      ],
+      "properties": {
+        "character_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "kind": {
+          "const": "GENERIC_PLACEHOLDER"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "color_hex": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "origin": {
+          "$ref": "#/$defs/vec3"
+        }
+      }
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "camera_id",
+        "location",
+        "target",
+        "lens_mm"
+      ],
+      "properties": {
+        "camera_id": {
+          "enum": [
+            "wide",
+            "two-shot",
+            "close-up"
+          ]
+        },
+        "location": {
+          "$ref": "#/$defs/vec3"
+        },
+        "target": {
+          "$ref": "#/$defs/vec3"
+        },
+        "lens_mm": {
+          "type": "number",
+          "minimum": 18,
+          "maximum": 100
+        }
+      }
+    },
+    "camera_cut": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_frame",
+        "end_frame",
+        "camera_id",
+        "beat_ids"
+      ],
+      "properties": {
+        "start_frame": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "camera_id": {
+          "enum": [
+            "wide",
+            "two-shot",
+            "close-up"
+          ]
+        },
+        "beat_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene_id",
+        "title",
+        "output_class",
+        "characters",
+        "cameras",
+        "camera_cuts"
+      ],
+      "properties": {
+        "scene_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "output_class": {
+          "enum": [
+            "SYNTHETIC_TEST",
+            "APPROVED_PREVIS"
+          ]
+        },
+        "characters": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/character"
+          }
+        },
+        "cameras": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/camera"
+          }
+        },
+        "camera_cuts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/camera_cut"
+          }
+        }
+      }
+    },
+    "frame_selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "CONTROL_FRAMES",
+            "ALL"
+          ]
+        },
+        "frames": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 24,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "CONTROL_FRAMES"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "required": [
+              "frames"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "ALL"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "not": {
+              "required": [
+                "frames"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "duration_seconds",
+        "fps",
+        "frame_start",
+        "frame_end",
+        "frame_selection"
+      ],
+      "properties": {
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 15
+        },
+        "fps": {
+          "enum": [
+            16,
+            24
+          ]
+        },
+        "frame_start": {
+          "const": 1
+        },
+        "frame_end": {
+          "type": "integer",
+          "minimum": 2
+        },
+        "frame_selection": {
+          "$ref": "#/$defs/frame_selection"
+        }
+      }
+    },
+    "render": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "engine",
+        "width",
+        "height",
+        "resolution_percentage",
+        "eevee_samples",
+        "passes",
+        "depth_encoding"
+      ],
+      "properties": {
+        "engine": {
+          "const": "EEVEE_AUTO"
+        },
+        "width": {
+          "type": "integer",
+          "enum": [
+            640,
+            832,
+            1920
+          ]
+        },
+        "height": {
+          "type": "integer",
+          "enum": [
+            360,
+            480,
+            1080
+          ]
+        },
+        "resolution_percentage": {
+          "type": "integer",
+          "const": 100
+        },
+        "eevee_samples": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "passes": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "RGB",
+              "DEPTH",
+              "NORMAL"
+            ]
+          },
+          "allOf": [
+            {
+              "contains": {
+                "const": "RGB"
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "const": "DEPTH"
+              },
+              "minContains": 1,
+              "maxContains": 1
+            }
+          ]
+        },
+        "depth_encoding": {
+          "const": "OPEN_EXR_FLOAT32_LINEAR"
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "root",
+        "mp4_preview"
+      ],
+      "properties": {
+        "root": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+        },
+        "mp4_preview": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

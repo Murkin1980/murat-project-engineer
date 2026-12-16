@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "job_id": "synthetic-smoke-001",
+  "profile": "SMOKE",
+  "scene": {
+    "scene_id": "SYNTHETIC-SMOKE-001",
+    "title": "Synthetic two-character room test",
+    "output_class": "SYNTHETIC_TEST",
+    "characters": [
+      { "character_id": "placeholder-a", "kind": "GENERIC_PLACEHOLDER", "label": "Placeholder A", "color_hex": "#3578A8", "origin": [-0.9, 0.0, 0.0] },
+      { "character_id": "placeholder-b", "kind": "GENERIC_PLACEHOLDER", "label": "Placeholder B", "color_hex": "#B86A49", "origin": [0.9, 0.4, 0.0] }
+    ],
+    "cameras": [
+      { "camera_id": "wide", "location": [0.0, -8.0, 3.2], "target": [0.0, 0.6, 1.2], "lens_mm": 32.0 },
+      { "camera_id": "two-shot", "location": [0.0, -5.4, 2.4], "target": [0.0, 0.5, 1.2], "lens_mm": 48.0 },
+      { "camera_id": "close-up", "location": [-1.7, -3.3, 2.0], "target": [-0.6, 0.25, 1.35], "lens_mm": 68.0 }
+    ],
+    "camera_cuts": [
+      { "start_frame": 1, "end_frame": 53, "camera_id": "wide", "beat_ids": ["SYN-B01"] },
+      { "start_frame": 54, "end_frame": 106, "camera_id": "two-shot", "beat_ids": ["SYN-B02"] },
+      { "start_frame": 107, "end_frame": 160, "camera_id": "close-up", "beat_ids": ["SYN-B03"] }
+    ]
+  },
+  "timeline": {
+    "duration_seconds": 10,
+    "fps": 16,
+    "frame_start": 1,
+    "frame_end": 160,
+    "frame_selection": { "mode": "CONTROL_FRAMES", "frames": [1, 53, 54, 106, 107, 160] }
+  },
+  "render": {
+    "engine": "EEVEE_AUTO",
+    "width": 640,
+    "height": 360,
+    "resolution_percentage": 100,
+    "eevee_samples": 8,
+    "passes": ["RGB", "DEPTH"],
+    "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
+  },
+  "output": { "root": "runs/synthetic-smoke-001", "mp4_preview": false },
+  "resume": { "enabled": true, "verify_sha256": true },
+  "production_gate": { "enabled": false },
+  "source_refs": []
+}
