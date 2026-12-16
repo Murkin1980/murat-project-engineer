@@ -35,11 +35,11 @@ The worktree checkout's three fixture hash assertions are affected by Windows CR
 
 ## CP5.5 — Preview benchmark
 
-Pending at first checkpoint commit; execution evidence is retained under `local-validation-2026-12-16\cp5.5-preview`.
+`PASS`: Blender 4.5.17 LTS rendered `synthetic-preview-001`, 160/160 frames, in 119.74 seconds. This is below the 30-minute maximum; it is a measured synthetic Preview result, not a Production forecast. Preview job SHA-256: `a157a1222d4dd9d3c3926d74c292ce2f080d303fd5a993a502a2572ede541ad5`.
 
 ## CP5.6 — Video assembly
 
-Pending at first checkpoint commit.
+`PASS`: FFmpeg 9.1 essentials assembled the sequence with `libx264`; manifest video QA passed. MP4: 346,401 bytes, SHA-256 `8022f96e5e5be079d5e66d6636937fca127376a4e18309b78ffb558260ef0d98`, H.264, 832×480, 16 FPS, 160 frames, 10.000 seconds. Total Preview run directory size: 160,824,177 bytes. RGB and EXR representative QA was performed with the local image viewer and Blender 4.5.17 EXR loading; depth values were finite, range 1.0–100.0025.
 
 ## CP5.7 — Final handoff
 
