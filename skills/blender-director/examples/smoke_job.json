@@ -37,7 +37,7 @@
     "passes": ["RGB", "DEPTH"],
     "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
   },
-  "output": { "root": "runs/synthetic-smoke-001", "mp4_preview": false },
+  "output": { "root": "synthetic-smoke-001", "mp4_preview": false },
   "resume": { "enabled": true, "verify_sha256": true },
   "production_gate": { "enabled": false },
   "source_refs": []

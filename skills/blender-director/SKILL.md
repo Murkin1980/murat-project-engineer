@@ -47,7 +47,7 @@ The BPY script builds the procedural room, two generic characters, simple animat
 
 The run manifest is atomically updated per frame. On resume, skip only frames with `COMPLETE` state whose required files exist and match their SHA-256 records. Re-render incomplete, missing, or mismatched frames. Never infer completion from file names alone.
 
-Before MP4 assembly, verify that the requested RGB sequence is contiguous, every image decodes, dimensions match the job, and hashes match the manifest. `ffprobe`/ffmpeg results and actual depth/normal values still need local review. Save logs and hardware diagnostics with the output.
+Before MP4 assembly, the package checks that the requested RGB sequence is contiguous, PNG headers/dimensions and hashes match the manifest, and each required frame is present. FFmpeg's `-xerror` path and reported encoded-frame count add checks during assembly; this is not a standalone full-decode or visual-quality certification. Review playback and actual depth/normal values locally, then save logs and hardware diagnostics with the output.
 
 ### 5. Handoff and reporting
 
@@ -58,15 +58,16 @@ Return the job path, output path, manifest, checks performed, and any missing fi
 - `NOT_RUN`: no local Blender/ffmpeg execution occurred;
 - `BLOCKED`: an explicit prerequisite failed.
 
-For Wan/VACE/Kaggle handoff, follow `experiments/blender-director/SIKOSH_KAGGLE_HANDOFF.md`. The contract is a proposed file boundary, not proof that Wan, VACE, ComfyUI, or a Kaggle notebook accepts the output. Do not upload or invoke inference without separate authorization.
+For Wan/VACE/Kaggle handoff, follow `docs/SIKOSH_KAGGLE_HANDOFF.md`. The contract is a proposed file boundary, not proof that Wan, VACE, ComfyUI, or a Kaggle notebook accepts the output. Do not upload or invoke inference without separate authorization.
 
 ## Files
 
-- Architecture: `experiments/blender-director/CP3_ARCHITECTURE.md`
-- Capability/reuse decisions: `experiments/blender-director/CP2_CAPABILITY_MATRIX.md`
-- Source audit: `experiments/blender-director/CP1_SOURCE_AUDIT.md`
+- Architecture: `docs/checkpoints/CP3_ARCHITECTURE.md`
+- Capability/reuse decisions: `docs/checkpoints/CP2_CAPABILITY_MATRIX.md`
+- Source audit: `docs/checkpoints/CP1_SOURCE_AUDIT.md`
 - Job/frame schemas: `schemas/`
 - Local launcher, diagnostics, validator, builder, encoder: `scripts/`
 - Synthetic examples: `examples/`
 - Independent host tests: `tests/`
-- Detailed local execution prompt and limitations: `experiments/blender-director/CODEX_EXECUTION_PROMPT.md` and `CP5_LIMITATIONS.md`
+- Detailed local execution prompt and limitations: `docs/CODEX_EXECUTION_PROMPT.md` and `docs/CP5_LIMITATIONS.md`
+- Static Wan/VACE capability notes and production economics model: `docs/checkpoints/CP6_WAN_VACE_CAPABILITY_NOTES.md` and `docs/checkpoints/CP7_PRODUCTION_ECONOMICS.md`

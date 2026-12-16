@@ -6,7 +6,7 @@
     "project_id": "BLENDER-DIRECTOR-SYNTHETIC",
     "scene_id": "SYNTHETIC-SMOKE-001",
     "source_contract_ref": "examples/smoke_job.json",
-    "source_contract_sha256": "c9e4dd4801ddf54316c0005e990e75e9244ece37bc28136935ab3e835b660a23"
+    "source_contract_sha256": "e504078cdc6d09d67ad2cdb179aca58ea09486ce21c1579bb10fdce091bd48e1"
   },
   "media": {
     "width": 640,

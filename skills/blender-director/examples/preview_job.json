@@ -37,7 +37,7 @@
     "passes": ["RGB", "DEPTH", "NORMAL"],
     "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
   },
-  "output": { "root": "runs/synthetic-preview-001", "mp4_preview": true },
+  "output": { "root": "synthetic-preview-001", "mp4_preview": true },
   "resume": { "enabled": true, "verify_sha256": true },
   "production_gate": { "enabled": false },
   "source_refs": []

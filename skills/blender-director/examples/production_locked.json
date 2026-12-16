@@ -37,7 +37,7 @@
     "passes": ["RGB", "DEPTH"],
     "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
   },
-  "output": { "root": "runs/production-locked", "mp4_preview": true },
+  "output": { "root": "production-locked", "mp4_preview": true },
   "resume": { "enabled": true, "verify_sha256": true },
   "production_gate": { "enabled": false },
   "source_refs": []

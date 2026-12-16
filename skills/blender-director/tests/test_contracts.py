@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import sys
+import tempfile
 import unittest
 from datetime import datetime
 from pathlib import Path
@@ -41,11 +42,31 @@ class ContractFixtureTests(unittest.TestCase):
         self.assertTrue(any("SMOKE is frame-only" in item for item in errors))
         self.assertTrue(any("safe relative path" in item for item in errors))
 
+    def test_malformed_frame_start_is_reported_without_type_error(self):
+        job = self.load("examples/smoke_job.json")
+        job["timeline"]["frame_start"] = [1]
+        errors = validate_job(job)
+        self.assertTrue(any("frame_start must be 1" in item for item in errors))
+
+    def test_windows_reserved_or_special_output_paths_are_rejected(self):
+        for output_root in ("CON", "frames/NUL.png", "frames:stream", "trailing."):
+            with self.subTest(output_root=output_root):
+                job = self.load("examples/smoke_job.json")
+                job["output"]["root"] = output_root
+                errors = validate_job(job)
+                self.assertTrue(any("safe relative path" in item for item in errors))
+
     def test_camera_cut_gap_is_rejected(self):
         job = self.load("examples/preview_job.json")
         job["scene"]["camera_cuts"][1]["start_frame"] = 55
         errors = validate_job(job)
         self.assertTrue(any("contiguous" in item for item in errors))
+
+    def test_camera_cut_requires_a_beat_reference(self):
+        job = self.load("examples/preview_job.json")
+        job["scene"]["camera_cuts"][0]["beat_ids"] = []
+        errors = validate_job(job)
+        self.assertTrue(any("beat_ids must contain" in item for item in errors))
 
     def test_frame_end_must_match_duration_and_rate(self):
         job = self.load("examples/preview_job.json")
@@ -73,6 +94,25 @@ class ContractFixtureTests(unittest.TestCase):
         }
         errors = validate_job(job, allow_production=True, base_dir=ROOT / "examples")
         self.assertTrue(any("benchmark report file does not exist" in item for item in errors))
+
+    def test_production_benchmark_must_be_json_and_match_its_sha256(self):
+        job = self.load("examples/production_locked.json")
+        with tempfile.TemporaryDirectory() as temporary:
+            base = Path(temporary)
+            report = base / "benchmark.json"
+            report.write_text('{"profile":"PREVIEW","observed":true}\n', encoding="utf-8")
+            raw = report.read_bytes()
+            job["production_gate"] = {
+                "enabled": True,
+                "approval_id": "UNIT-TEST-ONLY",
+                "benchmark_ref": "benchmark.json",
+                "benchmark_sha256": hashlib.sha256(raw).hexdigest(),
+            }
+            self.assertEqual(validate_job(job, allow_production=True, base_dir=base), [])
+            report.write_text("not-json", encoding="utf-8")
+            job["production_gate"]["benchmark_sha256"] = hashlib.sha256(report.read_bytes()).hexdigest()
+            errors = validate_job(job, allow_production=True, base_dir=base)
+            self.assertTrue(any("valid UTF-8 JSON" in item for item in errors))
 
     def test_prepared_manifest_does_not_fabricate_hardware_measurements(self):
         manifest = self.load("examples/manifest_prepared_fixture.json")
