@@ -1,0 +1,17 @@
+{
+  "checkpoint": "CP-CHAR-01.1-01.2",
+  "mpe_disposition": "REUSE_COMPONENT",
+  "status": "INSTALLED_SMOKE_VALIDATED",
+  "runtime_root": "C:/Projects/ai-serial-character-face-cp-char-01",
+  "blender": {"version": "4.5.17 LTS", "build_hash": "2f5ec98689b8", "portable": true},
+  "mpfb": {"version": "2.0.18", "package_sha256": "c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad", "source": "official Blender Extensions"},
+  "rigify": {"source": "bundled with Blender 4.5.17", "installed_separately": false, "smoke": "PASS"},
+  "asset_packs": {
+    "makehuman_system_assets": {"sha256": "b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107", "license": "CC0"},
+    "faceunits01": {"sha256": "d113107bd7eb59f3af4df6fc0ec29bfcc593f496d0b336aec14f086a80ce7146", "license": "CC0"},
+    "visemes01": {"sha256": "f61f4f36bb4fe43486efa2a644eea9d6760e510bde10eec97a4ddf28424e4d3", "license": "CC0"},
+    "visemes02": {"sha256": "a69ab6fb95ddd5f56f70acc7e859f5f9c6ae613c527d577ea1571eff2183d29e", "license": "CC0"}
+  },
+  "validation": {"neutral_human": "NOT_RUN", "neutral_rigify": "PASS", "face_deformation": "NOT_RUN", "lip_sync": "NOT_RUN"},
+  "arman_identity": {"reference": "AI-serial-v2/production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg", "status": "CANDIDATE_ONLY", "exact_reconstruction_claim": false}
+}
