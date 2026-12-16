@@ -34,6 +34,24 @@
 | AI-serial-v2 | `experiments/exp-23-papermorph-interactive-artifact/evidence/cp02-ai-serial-results.md` records the prior owner-authorized, read-only fixture review; current API request is 403. | Private canonical project; no content read in this task | Use only sanitized, synthetic sample content here. Do not quote, mutate, or infer private canon. |
 | Style DNA Engine / Salamat Furniture Studio | No corresponding tracked project folder. Candidate GitHub repository names checked were not found at those exact paths; absence from this checkout is not proof that no project exists elsewhere. | Not verified | No project-specific adapter implementation. Keep profiles portable and report the access limitation. |
 
+## CP0 reconciliation addendum — MPE and AI-serial-v2
+
+This addendum closes the repository-visible component crosswalk without overstating access to private canon.
+
+### MPE component boundary
+
+- **Governance and scope:** retain `AGENTS.md`, MPE scope/deep-change controls, evidence discipline, and the `REUSE_COMPONENT`/zero-budget boundary. The Blender Director remains opt-in and repository-local; no global activation or service is introduced.
+- **Narrative/source lineage:** EXP-23 supplies the existing action/beat coverage and derived-artifact precedent. EXP-24 CP-13 supplies the frozen source contract, ordered storyboard marks/cues, media-manifest provenance/versioning, and a tested downstream preview path. Blender output must reference these IDs and remain a derived previs/render artifact; it does not replace canon, the storyboard, or Remotion.
+- **Furniture boundary:** EXP-54 remains a planned, isolated benchmark. No geometry, BOM, contract, or private Kupe source is changed or inferred.
+- **AI-serial-v2 evidence boundary:** the canonical `Murkin1980/AI-serial-v2` repository is private and this session's configured GitHub access returned 403 in prior checks. The local, owner-authorized and sanitized derivative is available at `experiments/exp-24-hyperframes-pr-video/cp13/fixtures/E01-S005_SANITIZED.md`; the frozen source/action/beat crosswalk is in `cp13/SCENE_CONTRACT.json`, with its derived timing in `EDITORIAL_STORYBOARD.json` and file/provenance mapping in `MEDIA_MANIFEST.json`. These local artifacts record the previously owner-authorized 20-action / 6-beat review and 20/20 coverage. They are not a fresh read or verification of the private canonical source.
+- **Reuse decision:** preserve `scene_id`, `action_id`, `beat_id`, action coverage, source references, approvals, and media provenance. A Blender shot may reference one or more existing beats and carry a stable shot/camera/frame range, but it must not create a parallel source/storyboard contract or infer canon facts. Only synthetic, procedural placeholders are used for the CP5 handoff fixture.
+
+### CP0 closure state
+
+- Repository-visible reuse and deduplication are reconciled; inaccessible owner-named integrations are explicitly excluded rather than blocking independent work.
+- **CP0 remains `PARTIAL`** because the private canonical AI-serial-v2 source cannot be re-read here. The local sanitized evidence is sufficient to design a source-agnostic adapter contract, not to claim a new canonical-source audit.
+- No private canon text is reproduced, and no AI-serial-v2 file is changed.
+
 ## What can be used unchanged
 
 1. MPE's scope/deep-change rules, run-state/evidence discipline, and zero-budget boundary.
@@ -84,12 +102,13 @@ These are gaps for this bounded experiment, not authorization for a service, mod
 - **Relief atom hypothesis:** validate once, preserve stable shot IDs, and regenerate only the requested shot/pass while keeping the other approved outputs unchanged.
 - **Evidence state:** no production workflow was observed; no elapsed-time baseline or user relief was measured. No Verified Relief Unit (VRU) is claimed.
 - **CP0:** `PARTIAL` — repository-local discovery and local/remote access checks completed; external/private project internals remain unavailable. No deep-change was encountered or attempted.
-- **Next:** read-only source audit (CP1), then consolidate only compatible capabilities (CP2), while keeping inaccessible or rights-unclear material explicitly unverified.
+- **Next after this addendum:** CP2 capability/deduplication matrix (`CP2_CAPABILITY_MATRIX.md`); then CP3 single-skill architecture and CP4 executable contracts. CP5 remains local-Codex-only; CP6/CP7 are static documentation work. CP1 source findings are consolidated in `CP1_SOURCE_AUDIT.md`, with unresolved canonical/license/runtime questions preserved as open.
 
 ## Evidence references
 
 - `experiments/EXPERIMENT_REGISTRY.json`
 - `experiments/exp-23-papermorph-interactive-artifact/evidence/cp02-ai-serial-results.md`
+- `experiments/exp-24-hyperframes-pr-video/cp13/fixtures/E01-S005_SANITIZED.md`
 - `experiments/exp-24-hyperframes-pr-video/cp13/SCENE_CONTRACT.json`
 - `experiments/exp-24-hyperframes-pr-video/cp13/EDITORIAL_STORYBOARD.json`
 - `experiments/exp-24-hyperframes-pr-video/cp13/MEDIA_MANIFEST.json`
