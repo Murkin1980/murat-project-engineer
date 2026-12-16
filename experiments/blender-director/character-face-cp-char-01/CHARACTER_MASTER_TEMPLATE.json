@@ -1,0 +1,34 @@
+{
+  "checkpoint": "CP-CHAR-01.4",
+  "blender": "4.5.17 LTS",
+  "mpfb": "2.0.18",
+  "human": "CP_CHAR_01_complete_character",
+  "rig": "Human.rigify",
+  "faceunits_loaded": [
+    "eyeBlinkLeft",
+    "eyeBlinkRight",
+    "eyeLookOutLeft",
+    "eyeLookOutRight",
+    "jawOpen",
+    "mouthSmileLeft",
+    "browDownLeft"
+  ],
+  "rigify_pose_bone_count": 930,
+  "controls": {
+    "head": "head",
+    "neck": "neck",
+    "jaw": "jaw_master",
+    "eye_left": "eye.L",
+    "eye_right": "eye.R"
+  },
+  "geometry_frame_1": {
+    "sha256": "0ce7c4377630dcbf722d4be4af7c41e9224c97378ab9f7d163786e9c7459f76c",
+    "vertex_records": 21126
+  },
+  "geometry_frame_10": {
+    "sha256": "a62696a31c1411cf47f61d0128eee9d997b9c437265e10867cd993d18f1c3b44",
+    "vertex_records": 21126
+  },
+  "computed_geometry_changed": true,
+  "shape_keys_preserved_with_skeleton": true
+}
