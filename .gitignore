@@ -17,3 +17,6 @@ dist/
 # EXP-23 Papermorph pilot: rendered page references (direct + preview) are private, regenerable from book.pdf via split_pages.py
 experiments/exp-23-papermorph-interactive-artifact/work/books/*/pages/*.png
 experiments/exp-23-papermorph-interactive-artifact/work/books/*/pages/preview/
+
+# Blender Director local validation outputs are large, reproducible, and handed off as a local ZIP.
+experiments/blender-director/local-validation-*/
