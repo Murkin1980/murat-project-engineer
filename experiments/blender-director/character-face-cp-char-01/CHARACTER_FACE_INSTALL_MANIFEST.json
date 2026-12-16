@@ -12,6 +12,6 @@
     "visemes01": {"sha256": "f61f4f36bb4fe43486efa2a644eea9d6760e510bde10eec97a4ddf28424e4d3", "license": "CC0"},
     "visemes02": {"sha256": "a69ab6fb95ddd5f56f70acc7e859f5f9c6ae613c527d577ea1571eff2183d29e", "license": "CC0"}
   },
-  "validation": {"neutral_human": "NOT_RUN", "neutral_rigify": "PASS", "face_deformation": "NOT_RUN", "lip_sync": "NOT_RUN"},
+  "validation": {"neutral_human": "PASS", "neutral_rigify": "PASS", "face_deformation": "PASS_FOR_FIVE_FACEUNITS", "lip_sync": "NOT_RUN"},
   "arman_identity": {"reference": "AI-serial-v2/production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg", "status": "CANDIDATE_ONLY", "exact_reconstruction_claim": false}
 }

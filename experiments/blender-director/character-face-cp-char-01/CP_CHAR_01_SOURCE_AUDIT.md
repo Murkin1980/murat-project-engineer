@@ -1,6 +1,6 @@
 # CP-CHAR-01 — source audit and installation record
 
-Status: `CP-CHAR-01.1 PASS / CP-CHAR-01.2 PASS / FACE GENERATION NOT STARTED`
+Status: `CP-CHAR-01.1 PASS / CP-CHAR-01.2 PASS / CP-CHAR-01.3-01.4 CAPABILITY PROBE PASS`
 
 Disposition: `REUSE_COMPONENT`.
 
@@ -38,6 +38,12 @@ MPFB's official source code is GPLv3. Its bundled graphical assets and the offic
 - Saved test: `results/CP-CHAR-01-neutral-rigify-test.blend`.
 - Blender version: `4.5.17 LTS (hash 2f5ec98689b8)`.
 - Asset packs were extracted only into the local MPFB user repository under the persistent pipeline root.
+
+## Face capability probe
+
+The neutral MPFB human was created through the MPFB Python API. Five official Faceunits 01 targets were resolved and loaded as real shape keys. The probe found non-zero vertex deformation for all five targets: `eyeBlinkLeft` 783 vertices, `eyeBlinkRight` 783, `jawOpen` 2543, `mouthSmileLeft` 1698, and `browDownLeft` 581. The probe BLEND and JSON evidence remain in the persistent pipeline results directory.
+
+This is evidence that the installed faceunits can deform the MPFB base mesh. It is not yet evidence of a complete facial rig, expression library, lip-sync, or Arman likeness.
 
 ## Not yet claimed
 
