@@ -1,0 +1,278 @@
+[
+ {
+  "dir": "run0A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run0A && cat A.txt task.txt",
+    "ms": 169,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/run0A && sh ../make.sh",
+    "ms": 499,
+    "output": 0
+   },
+   {
+    "cmd": "cd lab/run0A && python3 ../check.py",
+    "ms": 857,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 857
+ },
+ {
+  "dir": "run1B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run1B && cat B.txt task.txt",
+    "ms": 160,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/run1B && sh ../make.sh && python3 ../check.py",
+    "ms": 636,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 636
+ },
+ {
+  "dir": "run2B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run2B && cat B.txt task.txt",
+    "ms": 163,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/run2B && sh ../make.sh && python3 ../check.py",
+    "ms": 667,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 667
+ },
+ {
+  "dir": "run3A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run3A && cat A.txt task.txt",
+    "ms": 161,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/run3A && sh ../make.sh",
+    "ms": 462,
+    "output": 0
+   },
+   {
+    "cmd": "cd lab/run3A && python3 ../check.py",
+    "ms": 835,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 835
+ },
+ {
+  "dir": "run4A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run4A && cat A.txt task.txt",
+    "ms": 164,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/run4A && sh ../make.sh",
+    "ms": 453,
+    "output": 0
+   },
+   {
+    "cmd": "cd lab/run4A && python3 ../check.py",
+    "ms": 814,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 814
+ },
+ {
+  "dir": "run5B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run5B && cat B.txt task.txt",
+    "ms": 156,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/run5B && sh ../make.sh && python3 ../check.py",
+    "ms": 658,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 658
+ },
+ {
+  "dir": "run6B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run6B && cat B.txt task.txt",
+    "ms": 167,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/run6B && sh ../make.sh && python3 ../check.py",
+    "ms": 620,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 620
+ },
+ {
+  "dir": "run7A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir run7A && cat A.txt task.txt",
+    "ms": 155,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/run7A && sh ../make.sh",
+    "ms": 417,
+    "output": 0
+   },
+   {
+    "cmd": "cd lab/run7A && python3 ../check.py",
+    "ms": 766,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 766
+ },
+ {
+  "dir": "ctrl0B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl0B && cat B.txt task.txt",
+    "ms": 175,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/ctrl0B && sh ../make.sh && python3 ../check.py",
+    "ms": 701,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 701
+ },
+ {
+  "dir": "ctrl1A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl1A && cat A.txt task.txt",
+    "ms": 155,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/ctrl1A && sh ../make.sh && python3 ../check.py",
+    "ms": 637,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 637
+ },
+ {
+  "dir": "ctrl2A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl2A && cat A.txt task.txt",
+    "ms": 154,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/ctrl2A && sh ../make.sh && python3 ../check.py",
+    "ms": 621,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 621
+ },
+ {
+  "dir": "ctrl3B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl3B && cat B.txt task.txt",
+    "ms": 153,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/ctrl3B && sh ../make.sh && python3 ../check.py",
+    "ms": 620,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 621
+ },
+ {
+  "dir": "ctrl4B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl4B && cat B.txt task.txt",
+    "ms": 154,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/ctrl4B && sh ../make.sh && python3 ../check.py",
+    "ms": 615,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 615
+ },
+ {
+  "dir": "ctrl5A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl5A && cat A.txt task.txt",
+    "ms": 154,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/ctrl5A && sh ../make.sh && python3 ../check.py",
+    "ms": 602,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 603
+ },
+ {
+  "dir": "ctrl6A",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl6A && cat A.txt task.txt",
+    "ms": 155,
+    "output": 25743
+   },
+   {
+    "cmd": "cd lab/ctrl6A && sh ../make.sh && python3 ../check.py",
+    "ms": 628,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 628
+ },
+ {
+  "dir": "ctrl7B",
+  "calls": [
+   {
+    "cmd": "cd lab && mkdir ctrl7B && cat B.txt task.txt",
+    "ms": 154,
+    "output": 998
+   },
+   {
+    "cmd": "cd lab/ctrl7B && sh ../make.sh && python3 ../check.py",
+    "ms": 615,
+    "output": "PASS {'codec_name': 'h264', 'width': 832, 'height': 480, 'pix_fmt': 'yuv420p', 'avg_frame_rate': '16/1', 'duration': '1.000000'} 16 unique frames\n"
+   }
+  ],
+  "ms": 615
+ }
+]
