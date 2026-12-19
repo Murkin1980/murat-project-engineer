@@ -1,6 +1,16 @@
 # MPE Self-Improvement Lab — Harness2
 
-Status: PROPOSED / DESIGN ONLY
+**EXP-41 · 19.12.2026 · Отдельная экспериментальная фаза завершена.**
+
+[Harness² B2](restart/iteration-02/B2.txt) рекомендован для безопасных обратимых задач по явному указанию в задании. Глобальное внедрение требует отдельного решения владельца.
+
+Основание — [сравнение режимов](restart/REPORT.md) и [проверка на задаче AI Serial](restart/iteration-02/REPORT.md). Дальнейшие улучшения — только в ходе реальной работы. Отдельных серий не планируем.
+
+## Архив исходного плана
+
+Ниже сохранён исторический замысел. Он не является текущим заданием. Завершение практического цикла не означает выполнения всех E0–E5 или CP-SI-01…07.
+
+Original status: PROPOSED / DESIGN ONLY
 Date: 2026-10-19
 New Idea Filter: EXPERIMENT
 Repository: Murkin1980/murat-project-engineer
