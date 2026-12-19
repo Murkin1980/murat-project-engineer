@@ -1,0 +1,67 @@
+{
+  "frames": [
+    {
+      "pts_time": "0.000000",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "pts_time": "0.062500"
+    },
+    {
+      "pts_time": "0.125000"
+    },
+    {
+      "pts_time": "0.187500"
+    },
+    {
+      "pts_time": "0.250000"
+    },
+    {
+      "pts_time": "0.312500"
+    },
+    {
+      "pts_time": "0.375000"
+    },
+    {
+      "pts_time": "0.437500"
+    },
+    {
+      "pts_time": "0.500000"
+    },
+    {
+      "pts_time": "0.562500"
+    },
+    {
+      "pts_time": "0.625000"
+    },
+    {
+      "pts_time": "0.687500"
+    },
+    {
+      "pts_time": "0.750000"
+    },
+    {
+      "pts_time": "0.812500"
+    },
+    {
+      "pts_time": "0.875000"
+    },
+    {
+      "pts_time": "0.937500"
+    }
+  ],
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "16/1",
+      "duration": "1.000000"
+    }
+  ]
+}

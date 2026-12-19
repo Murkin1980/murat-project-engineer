@@ -1,0 +1,51 @@
+{
+  "repo": "Murkin1980/AI-serial-v2",
+  "revision": "697ec10761e4b73ef51ae42a02022d0348a05ce8",
+  "directory": "production/pilot-preproduction/results/E01-S006-control-frames-v2/frames/depth/",
+  "channel": "V",
+  "dtype": "<f4",
+  "units": "unconfirmed",
+  "mask": "unconfirmed",
+  "verification": "FFmpeg = ZIP = NPZ, bitwise",
+  "frames": {
+    "frame_000064": {
+      "blob": "76f4ae31964bdee7b914d7f29e35670f2d9ac34e",
+      "shape": [
+        480,
+        832
+      ],
+      "min": 2.38382887840271,
+      "median": 3.397226333618164,
+      "max": 6.65266227722168,
+      "unique": 18269,
+      "finite_positive": 399360,
+      "raw_sha256": "6b64bec41f45e725ec3ed028a0b9fcb334392ba015d5fb9fe2efd7344840ee2b"
+    },
+    "frame_000240": {
+      "blob": "659af8af09351b8527a206e89c53db69a9deb701",
+      "shape": [
+        480,
+        832
+      ],
+      "min": 3.9396378993988037,
+      "median": 6.286389350891113,
+      "max": 9.473129272460938,
+      "unique": 6528,
+      "finite_positive": 399360,
+      "raw_sha256": "3c1bdb029f40750564121171575fa74fa08def90317502d244112c29cf18b956"
+    },
+    "frame_000416": {
+      "blob": "ea38f076908827567a94f84a5576a3172680b12e",
+      "shape": [
+        480,
+        832
+      ],
+      "min": 3.568855047225952,
+      "median": 8.021204948425293,
+      "max": 8.423277854919434,
+      "unique": 14330,
+      "finite_positive": 399360,
+      "raw_sha256": "85f6b54bfedb0298300d0e0e8a1d13fc609664381490cd80de79c19b90ce00c1"
+    }
+  }
+}
