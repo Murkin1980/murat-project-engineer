@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "run_id": "run-cpharness-recovery-02a-01",
   "project": "Murat Project Engineer",
-  "task": "EXP-HARNESS-RECOVERY-02 Phase A; five operations defined in TASK.md; only operations 1–3 authorized in this phase.",
+  "task": "EXP-HARNESS-RECOVERY-02 Phase A; five operations defined in TASK.md; only operations 1–3 authorized in this phase. Operation 1 COMPLETE; operation 2 pending.",
   "start_timestamp": null,
   "end_timestamp": null,
   "risk_tier": "VERIFIED",
@@ -13,7 +13,8 @@
   "route_profiles": [],
   "files_changed": [
     "experiments/harness2-self-improvement/recovery-02a/TASK.md",
-    "experiments/harness2-self-improvement/recovery-02a/RECOVERY-STATE.json"
+    "experiments/harness2-self-improvement/recovery-02a/RECOVERY-STATE.json",
+    "experiments/harness2-self-improvement/recovery-02a/evidence/OP-01-SOURCE-INVENTORY.md"
   ],
   "commands_tools_used": [
     "GitHub MCP fetch_file/create_file/update_file; no shell, tests, CI, merge, or deploy"
@@ -23,6 +24,11 @@
       "gate_id": "PHASE_A_SCOPE",
       "result": "PASS",
       "evidence_ref": "experiments/harness2-self-improvement/recovery-02a/TASK.md"
+    },
+    {
+      "gate_id": "OP_01_GITHUB_READBACK",
+      "result": "PASS",
+      "evidence_ref": "experiments/harness2-self-improvement/recovery-02a/evidence/OP-01-SOURCE-INVENTORY.md"
     }
   ],
   "judge_verdict": null,
@@ -42,7 +48,8 @@
     "experiments/harness2-self-improvement/recovery-02a/TASK.md"
   ],
   "artifact_refs": [
-    "experiments/harness2-self-improvement/recovery-02a/TASK.md"
+    "experiments/harness2-self-improvement/recovery-02a/TASK.md",
+    "experiments/harness2-self-improvement/recovery-02a/evidence/OP-01-SOURCE-INVENTORY.md"
   ],
   "handoff_refs": [],
   "baseline_run": null,
