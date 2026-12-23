@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-10-16",
+  "updated_at": "2026-12-23",
   "experiments": [
     {
       "experiment_id": "EXP-ALEXANDRIA",
@@ -661,6 +661,23 @@
         "https://github.com/Murkin1980/murat-project-engineer/pull/108"
       ],
       "updated_at": "2026-10-16"
+    },
+    {
+      "experiment_id": "EXP-HARNESS-RECOVERY-02",
+      "name": "Persistent checkpoint enforcement — Phase A",
+      "owning_project": "Murat Project Engineer",
+      "status": "RUNNING",
+      "why": "Test whether existing B2, experiment registry and Run Report evidence can persist task checkpoints for a later independent executor without new runtime or registry.",
+      "date_added": "2026-12-23",
+      "next_action": "Phase A op 1: record the 14-field recovery mapping against existing contracts as an auditable checkpoint artifact. Stop after op 3; Phase B/C are owner-run.",
+      "result_summary": "Phase A started in an isolated branch. No independent recovery has occurred yet; do not claim PASS.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "experiments/harness2-self-improvement/recovery-02a",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/tree/experiment/cp-harness-recovery-02a/experiments/harness2-self-improvement/recovery-02a"
+      ],
+      "pr_or_issue_links": [],
+      "updated_at": "2026-12-23"
     }
   ]
 }
