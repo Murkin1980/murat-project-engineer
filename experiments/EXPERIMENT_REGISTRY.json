@@ -669,12 +669,13 @@
       "status": "RUNNING",
       "why": "Test whether existing B2, experiment registry and Run Report evidence can persist task checkpoints for a later independent executor without new runtime or registry.",
       "date_added": "2026-12-23",
-      "next_action": "Phase A op 2: map the 14 recovery fields to existing MPE contract fields. Op 1 source inventory is committed and GitHub-readback verified.",
+      "next_action": "Phase A op 3: read back and verify the source inventory and field map from GitHub, then checkpoint those results in the existing Run Report. Stop after op 3.",
       "result_summary": "Phase A started in an isolated branch. No independent recovery has occurred yet; do not claim PASS.",
       "repo": "Murkin1980/murat-project-engineer",
       "experiment_path": "experiments/harness2-self-improvement/recovery-02a",
       "evidence_links": [
-        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-recovery-02a/experiments/harness2-self-improvement/recovery-02a/evidence/OP-01-SOURCE-INVENTORY.md"
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-recovery-02a/experiments/harness2-self-improvement/recovery-02a/evidence/OP-01-SOURCE-INVENTORY.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-recovery-02a/experiments/harness2-self-improvement/recovery-02a/evidence/OP-02-STATE-FIELD-MAP.md"
       ],
       "pr_or_issue_links": [],
       "updated_at": "2026-12-23"
