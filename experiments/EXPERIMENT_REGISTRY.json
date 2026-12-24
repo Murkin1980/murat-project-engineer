@@ -682,6 +682,29 @@
       ],
       "pr_or_issue_links": [],
       "updated_at": "2026-12-24"
+    },
+    {
+      "experiment_id": "EXP-HARNESS-PRINCIPLES-01",
+      "name": "Goal-oriented and repository-native principles",
+      "owning_project": "Murat Project Engineer",
+      "status": "PASS",
+      "why": "Make the existing owner-goal/executor-method boundary and repository-native principle resolution explicit without adding a runtime, duplicated documentation layer or second source of truth.",
+      "date_added": "2026-12-24",
+      "next_action": "Reuse the explicit goal contract and context resolution order in future bounded MPE work. No runtime integration is authorized by this result.",
+      "result_summary": "PASS: reused EXP-29 isolated A/B proof on a real context-heavy MPE task. Repository-native packet was FRESH; answers were identical; context bytes fell 93,730→13,631 (-85.46%), tool operations 7→1, failed reads 0. Verify dashboard check also passed 43/43.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "experiments/cp-harness-principles-01",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/docs/OPERATING_MODEL.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/context/CONTEXT_MAP.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/experiments/cp-harness-principles-01/README.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/experiments/cp-harness-principles-01/RESULTS.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/experiments/cp-harness-principles-01/evidence/cp03.json",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/experiments/cp-harness-principles-01/evidence/verification.json",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-principles-01/experiments/cp-harness-principles-01/evidence/verify_dashboard.log"
+      ],
+      "pr_or_issue_links": [],
+      "updated_at": "2026-12-24"
     }
   ]
 }
