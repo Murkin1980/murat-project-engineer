@@ -74,6 +74,18 @@ If a task needs to deviate from the current workspace default, record the concre
 
 Opinionated Workspace is a default-resolution policy, not a new runtime or vendor lock. Defaults remain replaceable when evidence justifies change.
 
+### 2.2 Goal-oriented execution invariant
+
+The owner supplies the intended outcome, applicable constraints, acceptance criteria,
+authority boundary and explicit non-goals. The executor chooses the method, order,
+tools and bounded implementation needed to reach that outcome. A prompt is therefore
+an outcome contract, not a demand to reproduce a human's preferred procedure.
+
+The executor must still preserve the repository's source-of-truth rules, hard gates,
+security/threat constraints, rollback and evidence requirements. If the chosen method
+would cross a deep-change boundary or cannot satisfy the acceptance criteria, it must
+stop or select a smaller compatible method; it must not silently reinterpret the goal.
+
 ### 3. Execution classification
 
 A concrete implementation task is classified using the existing MPE risk tiers:
