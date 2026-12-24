@@ -1,0 +1,24 @@
+CP-HARNESS-VERIFY-01
+command: npm run check
+environment: node v24.24.0; npm 11.21.3
+exit_status: 0
+elapsed_ms: 762
+
+DASHBOARD BUILD PASSED
+source: dashboard/public
+output dir: dist
+assets: 9 files, 60955 bytes
+views: desktop /registry/portfolio.svg; mobile 7 status views (<= 390px, 14px)
+
+DASHBOARD DEPLOY CHECKS
+PASS config (5/5)
+PASS build (1/1)
+PASS preview (1/1)
+PASS route (5/5)
+PASS asset (5/5)
+PASS parity (5/5)
+PASS views (7/7)
+PASS mobile-390 (6/6)
+PASS content (8/8)
+
+ALL CHECKS PASSED: 43/43
