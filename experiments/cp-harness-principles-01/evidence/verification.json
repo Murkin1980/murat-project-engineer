@@ -1,0 +1,34 @@
+{
+  "checkpoint_id": "CP-HARNESS-PRINCIPLES-01",
+  "experiment_id": "EXP-HARNESS-PRINCIPLES-01",
+  "result": "PASS",
+  "decision": "EXTEND_EXISTING",
+  "repository": "Murkin1980/murat-project-engineer",
+  "branch": "experiment/cp-harness-principles-01",
+  "practical_experiment": {
+    "harness_reused": "EXP-29 fresh_session.py / bootstrap_builder.py",
+    "packet_status": "FRESH",
+    "answers_identical": true,
+    "failed_reads": 0,
+    "arm_a": {"files_read": 5, "tool_ops": 7, "bytes_read": 93730},
+    "arm_b": {"files_read": 1, "tool_ops": 1, "bytes_read": 13631},
+    "bytes_reduction_ratio": 0.8546,
+    "tool_ops_reduction_ratio": 0.8571
+  },
+  "verify": {
+    "command": "npm run check",
+    "result": "PASS",
+    "checks_passed": 43,
+    "checks_total": 43,
+    "elapsed_ms": 902,
+    "additional_cost_usd": 0
+  },
+  "changes": [
+    "docs/OPERATING_MODEL.md",
+    "context/CONTEXT_MAP.md",
+    "experiments/cp-harness-principles-01/"
+  ],
+  "production_changed": false,
+  "main_changed": false,
+  "deep_change": "NOT_DETECTED"
+}
