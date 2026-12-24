@@ -1,0 +1,32 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> murat-project-engineer-dashboard@1.0.0 check
+> node scripts/check_dashboard_deploy.mjs
+
+DASHBOARD BUILD PASSED
+source:      dashboard/public
+output dir:  dist
+assets:      9 files, 60955 bytes (0 written, 9 unchanged)
+views:       desktop /registry/portfolio.svg; mobile 7 status views (<= 390px, 14px)
+  19c817858cd2   12974 B  /index.html
+  e2a26aefadb8    1191 B  /registry/mobile/status-fail.svg
+  4f617f0a48f0    4442 B  /registry/mobile/status-hold.svg
+  f64ba48f7400    1203 B  /registry/mobile/status-partial.svg
+  715637599ee2    8572 B  /registry/mobile/status-pass.svg
+  a7774dcd87bd    4936 B  /registry/mobile/status-planned.svg
+  e7477ccc23fe    1183 B  /registry/mobile/status-ready_to_test.svg
+  2f77bfb84053    2577 B  /registry/mobile/status-retired.svg
+  66bacb630239   23877 B  /registry/portfolio.svg
+
+DASHBOARD DEPLOY CHECKS
+PASS  config (5/5)
+PASS  build (1/1)
+PASS  preview (1/1)
+PASS  route (5/5)
+PASS  asset (5/5)
+PASS  parity (5/5)
+PASS  views (7/7)
+PASS  mobile-390 (6/6)
+PASS  content (8/8)
+
+ALL CHECKS PASSED: 43/43
