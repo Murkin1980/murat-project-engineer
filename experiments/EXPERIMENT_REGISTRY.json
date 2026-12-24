@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-10-16",
+  "updated_at": "2026-12-24",
   "experiments": [
     {
       "experiment_id": "EXP-ALEXANDRIA",
@@ -661,6 +661,27 @@
         "https://github.com/Murkin1980/murat-project-engineer/pull/108"
       ],
       "updated_at": "2026-10-16"
+    },
+    {
+      "experiment_id": "EXP-HARNESS-VERIFY-01",
+      "name": "Universal Verify skill",
+      "owning_project": "Murat Project Engineer",
+      "status": "PASS",
+      "why": "Extend the existing MPE verified playbook and evidence mechanisms with one executor-neutral practical verification instruction, so an agent cannot claim completion from build or unit-test success alone.",
+      "date_added": "2026-12-24",
+      "next_action": "Reuse docs/VERIFY_SKILL.md in future bounded MPE tasks. Validate on a second existing project in a separately authorized checkpoint before any broader adoption or runtime integration.",
+      "result_summary": "PASS: real local dashboard build, preview and user-facing route/asset scenario completed with 43/43 checks, 0 bugs found, 0 bugs fixed, 918 ms wall time and $0 additional cost. No production, main, runtime, contract or Recovery changes.",
+      "repo": "Murkin1980/murat-project-engineer",
+      "experiment_path": "experiments/cp-harness-verify-01",
+      "evidence_links": [
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-verify-01/docs/VERIFY_SKILL.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-verify-01/experiments/cp-harness-verify-01/README.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-verify-01/experiments/cp-harness-verify-01/RESULTS.md",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-verify-01/experiments/cp-harness-verify-01/evidence/verification.json",
+        "https://github.com/Murkin1980/murat-project-engineer/blob/experiment/cp-harness-verify-01/experiments/cp-harness-verify-01/evidence/verification.log"
+      ],
+      "pr_or_issue_links": [],
+      "updated_at": "2026-12-24"
     }
   ]
 }
