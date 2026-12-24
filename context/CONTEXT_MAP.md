@@ -6,6 +6,22 @@ Purpose: progressive disclosure for Murat Project Engineer Experts. This file is
 
 When sources conflict, follow `context/PROJECT_CONTEXT.md` and the active project's source-of-truth rules. Stop rather than silently reconciling binding conflicts.
 
+## Repository-native principles
+
+Permanent product, design, security/threat and execution principles live in the
+repository's versioned source files, not only in a chat prompt. Resolve them through
+the existing source hierarchy:
+
+1. explicit owner goal and approved checkpoint;
+2. `AGENTS.md`, `FOUNDATION.md`, `DESIGN.md` and current `STATUS.md` when present;
+3. MPE governance, security model and deep-change rules;
+4. applicable skills, playbooks, contracts and approved decisions;
+5. experiment evidence and derived context packets.
+
+Derived packets and handoffs may shorten retrieval, but they never become a second
+authority. An executor must preserve provenance, treat a missing applicable principle
+as unknown, and stop rather than invent a product or security rule.
+
 ## Core sources
 
 | Source | Read when | Mandatory for |
