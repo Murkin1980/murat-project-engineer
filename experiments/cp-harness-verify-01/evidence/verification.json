@@ -1,0 +1,37 @@
+{
+  "checkpoint_id": "CP-HARNESS-VERIFY-01",
+  "experiment_id": "EXP-HARNESS-VERIFY-01",
+  "result": "PASS",
+  "decision": "EXTEND_EXISTING",
+  "repository": "Murkin1980/murat-project-engineer",
+  "branch": "experiment/cp-harness-verify-01",
+  "command": "npm run check",
+  "scenario": [
+    "build dashboard",
+    "start local preview",
+    "request /, /registry/, /brief and /unknown/deep/route",
+    "fetch referenced assets and compare served bytes to committed sources",
+    "check desktop and mobile registry views and 390px contract"
+  ],
+  "checks_passed": 43,
+  "checks_total": 43,
+  "bugs_found": 0,
+  "bugs_fixed": 0,
+  "verification_time_ms": 762,
+  "additional_cost_usd": 0,
+  "artifact": {
+    "path": "dist/",
+    "files": 9,
+    "bytes": 60955
+  },
+  "graphify": {
+    "status": "NOT_PRESENT_IN_CURRENT_MPE_REPOSITORY",
+    "required_by_verify": false
+  },
+  "ponytail": {
+    "status": "NOT_PRESENT_IN_CURRENT_MPE_REPOSITORY",
+    "required_by_verify": false
+  },
+  "production_changed": false,
+  "deep_change": "NOT_DETECTED"
+}
