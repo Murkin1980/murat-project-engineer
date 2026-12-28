@@ -4,7 +4,7 @@ Status: **BUILD instruction layer, CP1 proposal; project-local; not an approved 
 
 ## Semantics
 
-The profile contains style metadata only. Every trait is a `Trait` with `value`, `status`, `confidence` and evidence. `status` is `observed`, `inferred`, `unknown`, or `conflicting`. Unknown/conflicting values are `null`. Confidence is evidence quality, not truth probability.
+The profile contains style metadata only. Each entry in `traits` is a `Trait` with `value`, `status`, `confidence` and evidence. `status` is `observed`, `inferred`, `unknown`, or `conflicting`. Unknown/conflicting values are `null`. Confidence is evidence quality, not truth probability.
 
 Prohibited content includes business facts, prices, dimensions, materials, technical parameters, product data, story canon and copied source text/assets. Those remain in the target project's sources.
 
@@ -101,7 +101,7 @@ Prohibited content includes business facts, prices, dimensions, materials, techn
 }
 ```
 
-`domains` remains deliberately open in v0.1 proposal so domain contracts can mature without pretending they are globally stable. BUILD should validate each enabled domain against its adapter-specific rules in addition to this shared shape.
+`domains` remains deliberately open in v0.1 proposal so domain contracts can mature without pretending they are globally stable. No domain is enabled in BUILD. A future enabled adapter must also validate its own fields.
 
 ## Valid abbreviated example
 
@@ -133,7 +133,7 @@ Profile A may own palette/composition while profile B owns motion timing. The co
 
 ## Compatibility and migration
 
-Readers must reject unsupported major versions and preserve unknown fields only when an adapter explicitly allows them. No silent migration. Schema changes that alter meaning or authority require owner review and a new proposal version; publication as a global contract is a separate deep-change decision.
+Accept exactly `0.1-proposal`. Reject every other version intact. Reject extra keys in closed objects. Retain opaque data in open objects for analysis only. Adapter-specific interpretation requires explicit approval. No silent migration. Schema changes that alter meaning or authority require owner review and a new proposal version; publication as a global contract is a separate deep-change decision.
 
 ## BUILD validation checklist
 

@@ -42,7 +42,7 @@ requiring an adapter, even if the input claims it is available.
 - **EXTRACT** — Segment supplied evidence by screen, beat or passage. Remove content.
   For each trait cite a locator, distinguish observation from interpretation and explain
   confidence. Mark absent evidence unknown. Return draft, exclusions and proposed token
-  mapping. Unknown rights force restricted analysis.
+  mapping. Restricted or unknown rights require restricted status and permission to analyze.
 - **APPLY** — Validate profile, target scope and rights for every intended use. Require
   target originals and approved traits. Pair each path with an existing token/component,
   original target unit, proposed treatment and acceptance check. Log DESIGN.md overrides
@@ -67,6 +67,23 @@ requiring an adapter, even if the input claims it is available.
   Never overwrite. Reopen, compare every field and revalidate. Unknown rights allow
   restricted analysis only where storage is permitted. Return path, revision and limits.
   Without write authority return an unsaved draft.
+
+## Mandatory WEB and MOTION fact review
+
+Fixture tests model decisions offline. They never intercept edits or prove fact preservation.
+For each authorized trial, including each revision, require these steps before PASS.
+
+1. Before styling, freeze the original revision. Capture a separate ledger of stable IDs,
+   exact values, units, labels, relationships and expected behavior with source locators.
+   A human reviewer confirms completeness against the original. Keep facts out of profiles.
+2. After styling, independently extract the same ledger from the candidate. For WEB check
+   prices, SKU, dimensions, materials and interactions at desktop and mobile sizes.
+   For MOTION check action and cue IDs, order, coverage, canon and factual captions.
+3. Diff both ways by ID. Inspect nested aliases, free text, omissions, additions, duplicates
+   and behavior changes. Require 100% coverage and zero factual or behavioral differences.
+   A human must inspect both artifacts and the diff. Record reviewer, revisions, evidence,
+   date and explicit verdict. Missing evidence or approval blocks PASS. Reject any delta,
+   preserve the original and repeat both checks after correction.
 
 ## Report
 

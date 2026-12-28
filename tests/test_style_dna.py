@@ -2,6 +2,7 @@
 import json
 import re
 import unittest
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,11 +71,23 @@ def shape(value, rule):
             invalid("range")
 
 
+# Finite fixture vocabulary. Match complete keys to avoid blocking lineHeight,
+# borderWidth and other style metadata. Human review covers context and prose.
+FACT_KEY = re.compile(
+    r"(?:product|item|cabinet|unit|sale|retail|total|business)?"
+    r"(?:prices?|costs?|dimensions?|width|height|depth|length|materials?|"
+    r"behaviou?rs?|canon|sku|stockkeepingunit|productcode|productid|itemcode|"
+    r"quantity|qty|цена|стоимость|ширина|высота|глубина|материал|артикул)"
+    r"(?:mm|cm|мм|см|kzt|usd|eur|тенге|id|code|name)?"
+)
+
+
 def reject_fact_fields(value):
-    """Structured fixture guard. Prose and aliases still require manual review."""
+    """Offline oracle only. Never assumes arbitrary input is safe."""
     if isinstance(value, dict):
         for key, child in value.items():
-            if key.casefold() in {"price", "dimensions", "materials", "behavior", "canon"}:
+            normalized = unicodedata.normalize("NFKC", key).casefold()
+            if FACT_KEY.fullmatch("".join(c for c in normalized if c.isalnum())):
                 invalid("protected fact")
             reject_fact_fields(child)
     elif isinstance(value, list):
@@ -106,6 +119,8 @@ def permit(profile, use):
     rights = profile["rights"]
     if profile["status"] == "disabled" or use not in rights["permitted_uses"]:
         invalid("permission")
+    if use == "analyze" and rights["state"] != "cleared" and profile["status"] != "restricted":
+        invalid("restricted analysis only")
     if use != "analyze" and (rights["state"] != "cleared" or not rights.get("basis")
                              or profile["status"] != "validated" or
                              any(c["resolution"] is None for c in profile["conflicts"])):
@@ -148,10 +163,58 @@ class StyleDNA(unittest.TestCase):
         p["rights"]["permitted_uses"].append("publish")
         permit(p, "reuse_private")
         p["rights"]["state"] = CASES["N1"]["state"]
+        p["status"] = "restricted"
         permit(p, "analyze")
         for use in CASES["N1"]["requests"]:
             with self.assertRaisesRegex(ValueError, "reuse blocked"):
                 permit(p, use)
+
+    def test_restricted_analysis(self):
+        p = self.web
+        p["rights"]["permitted_uses"].extend(["publish", "commercial"])
+        for state in ("restricted", "unknown"):
+            p["rights"]["state"] = state
+            for status in ("draft", "validated", "disabled", "restricted"):
+                p["status"] = status
+                if status == "restricted":
+                    permit(p, "analyze")
+                else:
+                    with self.assertRaises(ValueError):
+                        permit(p, "analyze")
+                for use in ("reuse_private", "publish", "commercial"):
+                    with self.assertRaises(ValueError):
+                        permit(p, use)
+        p["rights"]["permitted_uses"] = []
+        with self.assertRaises(ValueError):
+            permit(p, "analyze")
+
+    def test_provenance_and_exact_version(self):
+        self.assertEqual(SCHEMA["properties"]["schema_version"]["const"], "0.1-proposal")
+        source = self.web["provenance"][0]
+        for locator in (source["locator"], "alternate location"):
+            with self.assertRaisesRegex(ValueError, "duplicate source"):
+                validate(dict(self.web, provenance=[source, dict(source, locator=locator)]))
+        for version in ("0.1", "0.2-proposal", "0.1-proposal.1"):
+            with self.assertRaisesRegex(ValueError, "version"):
+                validate(dict(self.web, schema_version=version))
+
+    def test_nested_fact_aliases(self):
+        for key in ("cost", "width", "material", "sku", "ＳＫＵ", "unitPrice",
+                    "HEIGHT_mm", "cabinet-depth-cm", "productCode", "behaviour",
+                    "stock keeping unit", "артикул", "цена_тенге", "ширина мм"):
+            with self.subTest(key=key):
+                patch = [{"nested": [{key: "override"}]}]
+                for section in ({"domains": {"web": {"patch": patch}}},
+                                {"quality": {"patch": patch}},
+                                {"conflicts": [dict(path="traits.palette", candidates=patch + ["x"],
+                                                    resolution=None)]}):
+                    with self.assertRaisesRegex(ValueError, "protected fact"):
+                        validate(dict(self.web, **section))
+                candidate = parse(json.dumps(self.web))
+                candidate["traits"]["palette"]["value"] = patch
+                with self.assertRaisesRegex(ValueError, "protected fact"):
+                    validate(candidate)
+        validate(dict(self.web, domains={"web": {"lineHeight": 1.4, "borderWidth": 1}}))
 
     def test_N2(self):
         case = CASES["N2"]
