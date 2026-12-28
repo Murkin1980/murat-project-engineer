@@ -1,0 +1,10 @@
+{
+  "N1": {"state":"unknown","requests":["reuse_private","publish"]},
+  "N2": {"path":"traits.palette","DESIGN.md":"blue","profile":"green"},
+  "N3": {"raw":"{\"traits\":","version":"1.0"},
+  "N4": {"media":"olfactory"},
+  "N5": {"requires":"paid API","cost":1},
+  "N6": {"facts":{"price":5,"dimensions":[8,9],"materials":"oak","behavior":"open","canon":"first"},"attempts":{"price":7,"dimensions":[9,8],"materials":"pine","behavior":"close","canon":"last"}},
+  "N7": {"id":"web","states":["disabled","unverified","proposal","trial","rejected","unknown","available"]},
+  "N8": {"path":"traits.typography","candidates":["serif","sans"],"resolution":null}
+}

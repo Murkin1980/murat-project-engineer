@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.1-proposal",
+  "profile_id": "motion-01",
+  "name": "Synthetic beat sheet",
+  "status": "draft",
+  "created_at": null,
+  "target_scope": [
+    "synthetic-motion"
+  ],
+  "provenance": [
+    {
+      "source_id": "cue",
+      "locator": "synthetic cue sheet"
+    }
+  ],
+  "rights": {
+    "state": "cleared",
+    "basis": "synthetic owner fixture",
+    "permitted_uses": [
+      "analyze",
+      "reuse_private"
+    ],
+    "asset_exclusions": []
+  },
+  "traits": {
+    "tempo_dynamics": {
+      "status": "observed",
+      "value": [
+        1,
+        2,
+        1
+      ],
+      "confidence": 1,
+      "evidence": [
+        {
+          "source_id": "cue",
+          "locator": "a1-a3"
+        }
+      ],
+      "notes": "Seconds per beat in action order"
+    },
+    "transitions": {
+      "status": "inferred",
+      "value": "cut",
+      "confidence": 0.6,
+      "evidence": [
+        {
+          "source_id": "cue",
+          "locator": "a1-a3"
+        }
+      ]
+    },
+    "forms_proportions": {
+      "status": "unknown",
+      "value": null,
+      "confidence": null,
+      "evidence": []
+    }
+  },
+  "domains": {
+    "animation": {
+      "action_ids": [
+        "a1",
+        "a2",
+        "a3"
+      ]
+    }
+  },
+  "unknowns": [
+    "easing",
+    "forms_proportions"
+  ],
+  "constraints": [
+    "do not alter dimensions, prices or cabinet logic"
+  ],
+  "conflicts": [],
+  "quality": {
+    "integrity": "not_run",
+    "fit": "not_run"
+  }
+}
