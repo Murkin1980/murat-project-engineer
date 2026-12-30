@@ -148,3 +148,7 @@ Until a separately approved shared helper replaces it, the EXP-29 harness is the
 
 ## Mandatory Harness² delegation rule
 For substantial checkpoints, read and apply the Global Harness² Multi-Agent Execution Protocol in `docs/GLOBAL_MPE_ENFORCEMENT.md`. Explicitly include delegation instructions in handoffs where independent workstreams justify native subagents. Preserve all scope and review gates.
+
+
+## Mandatory Harness² context economy rule
+For context-heavy and resumptive checkpoints, apply the Global Harness² Context Economy & Session Recovery Protocol in `docs/GLOBAL_MPE_ENFORCEMENT.md`. Reuse the EXP-29 bootstrap or existing compact HANDOFF; prefer fresh sessions for model switches, verify freshness and preserve mandatory governance and evidence. Save at stable milestones and avoid rediscovery. Existing Arena bootstrap requirements remain in force.
