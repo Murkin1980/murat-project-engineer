@@ -145,3 +145,6 @@ Required behavior:
 6. Do **not** require a bootstrap for a small self-contained task where it would add more context than it saves.
 
 Until a separately approved shared helper replaces it, the EXP-29 harness is the reference implementation for Arena bootstrap generation and verification.
+
+## Mandatory Harness² delegation rule
+For substantial checkpoints, read and apply the Global Harness² Multi-Agent Execution Protocol in `docs/GLOBAL_MPE_ENFORCEMENT.md`. Explicitly include delegation instructions in handoffs where independent workstreams justify native subagents. Preserve all scope and review gates.

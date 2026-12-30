@@ -216,3 +216,13 @@ frozen reference
 ```
 
 Default correction budget: **1 initial render + up to 3 targeted cycles**. Stop early when desktop and mobile fidelity are both >=4.6, or the latest average fidelity gain is <0.10. Do not use 5 cycles by default. This is a reusable workflow rule, not authorization for a new screenshot-to-code platform.
+
+## Global Harness² Multi-Agent Execution Protocol
+
+Owner-approved 2026-12-30. Applies to all MPE projects and executors (Antigravity, Codex, Work, Arena and others) within available native capabilities.
+
+Before substantial execution, assess independent workstreams and explicitly include delegation instructions in the checkpoint/handoff. Use native subagents when parallel work offers meaningful value within authorized budget, permissions and limits; otherwise execute directly and record the reason. Small tasks normally need one agent; 2–3 for medium and 4–8 for broad research are guidance, not quotas. No new orchestration infrastructure.
+
+Lead executor owns decomposition, scoped context and acceptance criteria, non-overlapping write ownership, dependencies, evidence verification, deduplication, integration and final result. Prefer parallel read-only research; serialize conflicting writes. Subagents inherit all project rules, privacy, security, budget, deep-change and stop gates; delegation grants no additional authority. Do not restart completed work. Preserve resumable handoffs. Internal review does not replace required independent external review.
+
+Report actual agents/tasks/status/results, elapsed time and resource usage when observable; distinguish unavailable metrics from zero. Compare quality, elapsed time and resource use against a comparable single-agent baseline where feasible; agent count is not a value metric. Never claim delegation or verification without evidence. If native delegation is unavailable, continue safely alone and report why.
